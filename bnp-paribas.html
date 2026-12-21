@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stabiliser un déploiement international, jusqu&#x27;au go-live · Thecha KOFFI</title>
+<meta name="description" content="Plusieurs pays, plusieurs équipes, un même outil achat à mettre en production. Mon rôle : tenir le cap pour mon cluster, en anglais, jusqu&#x27;au go-live.">
+<meta property="og:title" content="Stabiliser un déploiement international, jusqu&#x27;au go-live · Thecha KOFFI"><meta property="og:image" content="https://thechakoffi.com/images/thecha-portrait.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='9' fill='%232E46F0'/><text x='16' y='21.5' font-family='Avenir Next,Arial' font-size='13' font-weight='800' fill='%23FFE15C' text-anchor='middle'>TK</text></svg>">
+<script>try{var l=localStorage.getItem('tk_lang');if(l)document.documentElement.lang=l;var t=localStorage.getItem('tk_theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<style>:root{--accent:#0E8A6A}
+:root{--paper:#F1F2F6;--card:#fff;--ink:#15172A;--muted:#565B73;--line:rgba(21,23,42,.13);--cobalt:#2E46F0;--mark:#FFE15C;--mark-ink:#15172A;
+--display:"Avenir Next","Avenir","Segoe UI",system-ui,sans-serif;--body:"Avenir Next","Avenir","Segoe UI",system-ui,sans-serif;--hand:"Bradley Hand","Segoe Print","Chalkboard SE","Comic Sans MS",cursive;--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#0F1020;--card:#181A2E;--ink:#ECEDF6;--muted:#A3A7C0;--line:rgba(236,237,246,.13);--cobalt:#8B98FF;--mark:#E9CC3F;--mark-ink:#0F1020}}
+:root[data-theme="dark"]{--paper:#0F1020;--card:#181A2E;--ink:#ECEDF6;--muted:#A3A7C0;--line:rgba(236,237,246,.13);--cobalt:#8B98FF;--mark:#E9CC3F;--mark-ink:#0F1020}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html[lang="fr"] .en,html[lang="en"] .fr{display:none!important}
+a{color:inherit}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:root{--accent-text:color-mix(in srgb,var(--accent) 72%,var(--ink))}
+:root[data-theme="dark"]{--accent-text:color-mix(in srgb,var(--accent) 50%,var(--ink))}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--accent-text:color-mix(in srgb,var(--accent) 50%,var(--ink))}}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--ink);color:var(--paper);padding:10px 16px;border-radius:3px;text-decoration:none;font-weight:600}
+.skip:focus{top:12px}
+:focus-visible{outline:2px solid var(--cobalt);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1040px,100% - 48px);margin-inline:auto}
+.label{display:block;font-family:var(--mono);font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
+h1,h2,h3{font-family:var(--display);letter-spacing:-.02em;line-height:1.08;text-wrap:balance}
+.progress{position:fixed;left:0;top:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--accent);z-index:70}
+.pnav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--display);font-weight:800}
+.logo b{display:grid;place-items:center;width:34px;height:34px;border-radius:3px;background:#2E46F0;color:#FFE15C;font-size:13px;transform:rotate(-4deg)}
+.tog{display:flex;border:1px solid var(--line);border-radius:3px;padding:3px;font-family:var(--mono);font-size:12px}
+.tog button{padding:7px 12px;min-width:38px;border-radius:3px;color:var(--muted)}
+.tog button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.phero{padding:70px 0 50px}
+.back{display:inline-block;margin-bottom:40px;text-decoration:none;color:var(--muted);font-size:14.5px;transition:color .2s,transform .2s}
+.back:hover{color:var(--ink);transform:translateX(-4px)}
+.phero h1{font-size:clamp(38px,6vw,72px);font-weight:800;letter-spacing:-.04em;max-width:16ch;margin-bottom:26px;position:relative}
+.phero h1::after{content:"";display:block;width:90px;height:8px;border-radius:3px;background:var(--accent);margin-top:22px;transform:rotate(-2deg)}
+.hook{font-size:clamp(19px,2.1vw,23px);max-width:58ch;line-height:1.5}
+.meta{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:12px 48px;margin-top:38px;padding-top:22px;border-top:1.5px solid var(--ink)}
+.meta dt{font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.meta dd{font-weight:600;margin-top:2px}
+section{padding:46px 0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.two p+p{margin-top:12px}
+.stakes{list-style:none}
+.stakes li{padding:12px 0 12px 30px;border-bottom:1px dashed var(--line);position:relative}
+.stakes li::before{content:"";position:absolute;left:4px;top:21px;width:12px;height:12px;border-radius:3px;background:var(--accent);transform:rotate(45deg)}
+.did{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.did li{display:flex;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:3px;padding:22px;transition:transform .35s cubic-bezier(.3,1.4,.5,1),border-color .3s}
+.did li:hover{transform:translateY(-4px) rotate(-.4deg);border-color:var(--accent)}
+.did .num{font-family:var(--mono);font-weight:700;color:var(--accent-text);font-size:14px;padding-top:3px}
+.did h3{font-size:18px;margin-bottom:4px}.did p{font-size:15px;color:var(--muted)}
+.band{background:#15172A;color:#F1F2F6;margin:30px 0;padding:56px 0}
+.band .label{color:rgba(241,242,246,.65)}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.kpi strong{display:block;font-family:var(--display);font-size:clamp(34px,4.6vw,54px);font-weight:800;letter-spacing:-.04em;line-height:1;color:#FFE15C}
+.kpi span{display:block;margin-top:10px;font-size:15px;opacity:.85;max-width:26ch}
+.lesson .big{font-family:var(--hand);font-size:clamp(24px,3vw,34px);line-height:1.3;color:var(--ink);max-width:30ch;transform:rotate(-1deg);position:relative;padding-left:26px;border-left:4px solid var(--accent)}
+.tools{margin-top:28px;color:var(--muted);font-size:15px}.tools b{color:var(--ink)}
+.q blockquote{background:var(--card);border:1px solid var(--line);border-radius:3px;padding:30px;transform:rotate(-.8deg);max-width:720px;position:relative}
+.q blockquote::before{content:"“";position:absolute;top:-34px;left:18px;font-family:Georgia,serif;font-size:100px;color:var(--accent);line-height:1}
+.q h3{font-size:21px;margin-bottom:10px}.q p{color:var(--muted)}.q footer{margin-top:14px;font-size:14px;font-weight:600}
+.pager{display:grid;grid-template-columns:1fr 1fr;gap:16px;border-top:1px solid var(--line);margin-top:30px}
+.pager a{text-decoration:none;padding:18px;border-radius:3px;border:1px solid var(--line);background:var(--card);transition:transform .25s,border-color .25s}
+.pager a:hover{transform:translateY(-3px);border-color:var(--cobalt)}
+.pager .nx{text-align:right}
+.pager small{display:block;font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.pager b{font-family:var(--display);font-size:17px}
+.cta{text-align:center;padding:60px 0 80px}
+.cta h2{font-size:clamp(28px,4vw,44px);margin-bottom:22px}
+.btn{display:inline-block;background:#2E46F0;color:#fff;text-decoration:none;font-weight:600;padding:15px 26px;border-radius:3px;transition:transform .25s}
+.btn:hover{transform:translateY(-2px) rotate(-1deg)}
+.pfoot{padding:24px 0 40px;font-size:13.5px;color:var(--muted);border-top:1px solid var(--line)}
+.rv{opacity:0;transform:translateY(20px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.on{opacity:1;transform:none}
+.cur-dot,.cur-ring{position:fixed;left:0;top:0;pointer-events:none;z-index:9999;border-radius:50%;opacity:0;transition:opacity .3s}
+.cur-dot{width:8px;height:8px;margin:-4px 0 0 -4px;background:var(--accent)}
+.cur-ring{width:38px;height:38px;margin:-19px 0 0 -19px;border:1.5px solid var(--ink);transition:opacity .3s,width .3s,height .3s,margin .3s,background .3s}
+html.cur .cur-ring{opacity:1}
+.cur-ring.link{width:56px;height:56px;margin:-28px 0 0 -28px;background:color-mix(in srgb,var(--mark) 45%,transparent);border-color:transparent}
+@media (max-width:760px){.two{grid-template-columns:1fr;gap:28px}.kpis{grid-template-columns:1fr}.meta{grid-template-columns:1fr 1fr}.pager{grid-template-columns:1fr}.pager .nx{text-align:left}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.001ms!important;animation-duration:.001ms!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+
+.figs .fg{margin-top:26px}.figs .fg h3{font-size:15px;font-family:var(--mono);font-weight:400;letter-spacing:.1em;text-transform:uppercase;color:#FFE15C;margin-bottom:14px}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.fig{border:1px solid rgba(241,242,246,.18);border-radius:3px;padding:18px}
+.fig strong{display:block;font-family:var(--display);font-size:46px;font-weight:800;letter-spacing:-.04em;line-height:1;color:#FFE15C}
+.fig b{display:block;margin-top:8px;font-size:15px}
+.fig span{display:block;margin-top:4px;font-size:13.5px;opacity:.7}
+.fignote{margin-top:26px;font-size:13px;opacity:.65;max-width:80ch}
+.q+.q{padding-top:10px}</style>
+</head>
+<body>
+<a class="skip" href="#main"><span class="fr">Aller au contenu</span><span class="en">Skip to content</span></a>
+<div class="progress" id="progress"></div>
+<nav class="pnav"><div class="wrap nav-in">
+  <a class="logo" href="../"><b>TK</b><span>Thecha KOFFI</span></a>
+  <div class="tog" role="group" aria-label="Langue / Language"><button data-lang="fr">FR</button><button data-lang="en">EN</button></div>
+</div></nav>
+<main id="main"><div class="fr">
+<header class="phero wrap">
+  <a class="back" href="../#realisations">← Retour au site</a>
+  <span class="label">Finance · KPMG · 2024–2026</span>
+  <h1>Stabiliser un déploiement international, jusqu&#x27;au go-live</h1>
+  <p class="hook">Plusieurs pays, plusieurs équipes, un même outil achat à mettre en production. Mon rôle : tenir le cap pour mon cluster, en anglais, jusqu&#x27;au go-live.</p>
+  <dl class="meta"><div><dt>Client</dt><dd>BNP Paribas CIB</dd></div><div><dt>Mon rôle</dt><dd>Cluster Lead · Chef de projet IT / PMO</dd></div><div><dt>Durée</dt><dd>8+ mois</dd></div></dl>
+</header>
+<section class="wrap two rv"><div><span class="label">Le contexte</span><p>Le déploiement international de PWISE, un outil achats, chez BNP Paribas CIB.</p><p>Un programme multi-pays et multi-acteurs, mené en anglais.</p></div><div><span class="label">Les enjeux</span><ul class="stakes"><li>Stabiliser l&#x27;outil avant la mise en production.</li><li>Gérer les incidents et la recette utilisateurs.</li><li>S&#x27;adapter aux contraintes locales de chaque pays.</li></ul></div></section>
+<section class="wrap"><span class="label rv">Ce que j'ai fait</span><ol class="did"><li class="rv"><span class="num">01</span><div><h3>Piloter le déploiement pays</h3><p>Suivi du déploiement sur les pays de mon cluster.</p></div></li><li class="rv"><span class="num">02</span><div><h3>Coordonner métiers et IT</h3><p>Faire travailler ensemble des équipes qui ne parlent pas le même langage.</p></div></li><li class="rv"><span class="num">03</span><div><h3>Organiser la recette (UAT)</h3><p>Préparer et suivre les tests utilisateurs.</p></div></li><li class="rv"><span class="num">04</span><div><h3>Suivre anomalies et incidents</h3><p>Un suivi clair, pour décider vite.</p></div></li><li class="rv"><span class="num">05</span><div><h3>Gouvernance et reporting</h3><p>Des instances et des reportings qui donnent de la visibilité.</p></div></li></ol></section>
+<section class="band"><div class="wrap"><span class="label">Ce qui a changé</span><div class="kpis"><div class="kpi rv"><strong>Go-live</strong><span>atteint de façon sécurisée</span></div><div class="kpi rv"><strong>Incidents</strong><span>mieux suivis et mieux priorisés</span></div><div class="kpi rv"><strong>Gouvernance</strong><span>renforcée, coordination internationale améliorée</span></div></div></div></section>
+<section class="wrap lesson rv"><span class="label">Ce que j'en retiens</span><p class="big">Un seul plan ne marche pas partout : il faut partir de ce que fait vraiment chaque équipe.</p><p class="tools"><b>Outils</b> · Jira · Confluence · Octane · Excel</p></section>
+<section class="wrap q rv"><span class="label">Ce qu'en dit le client</span><blockquote><h3>« Un véritable atout pour stabiliser la mission et rassurer le client »</h3><p>Thecha a rapidement pris en main des sujets complexes dans un contexte exigeant, apportant autonomie, rigueur et stabilité à l&#x27;équipe projet.</p><footer>Transformation Digitale · BNP Paribas</footer></blockquote></section>
+</div><div class="en">
+<header class="phero wrap">
+  <a class="back" href="../#realisations">← Back to the site</a>
+  <span class="label">Finance · KPMG · 2024–2026</span>
+  <h1>Stabilising an international rollout, through go-live</h1>
+  <p class="hook">Several countries, several teams, one procurement tool to put into production. My role: keep my cluster on track, in English, all the way to go-live.</p>
+  <dl class="meta"><div><dt>Client</dt><dd>BNP Paribas CIB</dd></div><div><dt>My role</dt><dd>Cluster Lead · IT Project Manager / PMO</dd></div><div><dt>Duration</dt><dd>8+ months</dd></div></dl>
+</header>
+<section class="wrap two rv"><div><span class="label">The context</span><p>The international rollout of PWISE, a procurement tool, at BNP Paribas CIB.</p><p>A multi-country, multi-stakeholder programme, run in English.</p></div><div><span class="label">The stakes</span><ul class="stakes"><li>Stabilise the tool before production.</li><li>Manage incidents and user acceptance testing.</li><li>Adapt to each country&#x27;s local constraints.</li></ul></div></section>
+<section class="wrap"><span class="label rv">What I did</span><ol class="did"><li class="rv"><span class="num">01</span><div><h3>Lead the country rollout</h3><p>Followed the rollout across the countries of my cluster.</p></div></li><li class="rv"><span class="num">02</span><div><h3>Coordinate business and IT</h3><p>Get teams who don&#x27;t speak the same language working together.</p></div></li><li class="rv"><span class="num">03</span><div><h3>Organise UAT</h3><p>Prepared and followed user acceptance tests.</p></div></li><li class="rv"><span class="num">04</span><div><h3>Track defects and incidents</h3><p>Clear tracking, to decide quickly.</p></div></li><li class="rv"><span class="num">05</span><div><h3>Governance and reporting</h3><p>Meetings and reports that give visibility.</p></div></li></ol></section>
+<section class="band"><div class="wrap"><span class="label">What changed</span><div class="kpis"><div class="kpi rv"><strong>Go-live</strong><span>reached safely</span></div><div class="kpi rv"><strong>Incidents</strong><span>better tracked and prioritised</span></div><div class="kpi rv"><strong>Governance</strong><span>strengthened, better international coordination</span></div></div></div></section>
+<section class="wrap lesson rv"><span class="label">What I take away</span><p class="big">One plan doesn&#x27;t fit every country: you have to start from what each team actually does.</p><p class="tools"><b>Tools</b> · Jira · Confluence · Octane · Excel</p></section>
+<section class="wrap q rv"><span class="label">What the client says</span><blockquote><h3>« A real asset to stabilise the mission and reassure the client »</h3><p>Thecha quickly took ownership of complex topics in a demanding context, bringing autonomy, rigour and stability to the project team.</p><footer>Digital Transformation · BNP Paribas</footer></blockquote></section>
+</div>
+<section class="wrap pager">
+  <a href="copilot.html"><small><span class="fr">Projet précédent</span><span class="en">Previous project</span></small><b><span class="fr">Faire de Copilot un réflexe, sur 6 sites</span><span class="en">Making Copilot a habit, across 6 sites</span></b></a>
+  <a href="sanofi.html" class="nx"><small><span class="fr">Projet suivant</span><span class="en">Next project</span></small><b><span class="fr">Donner de la visibilité à un programme de séparation digitale</span><span class="en">Bringing visibility to a digital separation programme</span></b></a>
+</section>
+<section class="wrap cta rv"><h2><span class="fr">Un projet similaire ? Parlons-en.</span><span class="en">A similar project? Let's talk.</span></h2>
+<a class="btn" href="../#contact"><span class="fr">Discuter d'une mission</span><span class="en">Discuss a project</span> →</a></section>
+</main>
+<footer class="pfoot wrap">© 2026 Thecha KOFFI · TEKOAH</footer>
+<div class="cur-ring" id="curRing" aria-hidden="true"></div><div class="cur-dot" id="curDot" aria-hidden="true"></div>
+<script>const root=document.documentElement;
+function setLang(l){root.lang=l;document.querySelectorAll('.tog button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));try{localStorage.setItem('tk_lang',l)}catch(e){}}
+document.querySelectorAll('.tog button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+setLang(root.lang==='en'?'en':'fr');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const prog=document.getElementById('progress');
+addEventListener('scroll',()=>{const h=root.scrollHeight-innerHeight;prog.style.transform='scaleX('+(h>0?scrollY/h:0)+')'},{passive:true});
+if(matchMedia('(pointer:fine)').matches&&!reduce){
+  const dot=document.getElementById('curDot'),ring=document.getElementById('curRing');let mx=-99,my=-99,rx=-99,ry=-99;
+  addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY;root.classList.add('cur');ring.classList.toggle('link',!!e.target.closest('a,button'))},{passive:true});
+  document.addEventListener('pointerleave',()=>root.classList.remove('cur'));
+  (function f(){rx+=(mx-rx)*.18;ry+=(my-ry)*.18;dot.style.transform=`translate(${mx}px,${my}px)`;ring.style.transform=`translate(${rx}px,${ry}px)`;requestAnimationFrame(f)})();
+}
+</script>
+</body></html>

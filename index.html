@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>
+  function loadGA() {
+    if (document.getElementById('ga-script')) return;
+    var s = document.createElement('script');
+    s.id = 'ga-script'; s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-G1HDV483JE';
+    document.head.appendChild(s);
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    window.gtag = gtag;
+    gtag('js', new Date());
+    gtag('config', 'G-G1HDV483JE', { anonymize_ip: true });
+  }
+  try { if (localStorage.getItem('tk_cookies') === 'accepted') loadGA(); } catch(e) {}
+</script>
+<title>Thecha KOFFI · AI Transformation & Change Management</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='9' fill='%232E46F0'/><text x='16' y='21.5' font-family='Avenir Next,Arial' font-size='13' font-weight='800' fill='%23FFE15C' text-anchor='middle'>TK</text></svg>">
+<meta name="description" content="Thecha KOFFI, consultante freelance AI Transformation & Change Management. Adoption de Microsoft 365 Copilot, déploiement d'outils et conduite du changement. Ex-KPMG, Capgemini, Deloitte. Paris, remote, international.">
+<meta name="robots" content="index, follow">
+<meta name="google-site-verification" content="S750qpvEeB-bu6R3FRiSmIHxdtUKlBbjJUPCQ8UVIuY">
+<meta name="author" content="Thecha KOFFI">
+<meta property="og:title" content="Thecha KOFFI · AI Transformation & Change Management">
+<meta property="og:description" content="Consultante freelance : adoption de l'IA, Microsoft 365 Copilot et conduite du changement. Ex-KPMG, Capgemini, Deloitte. Disponible en janvier 2027.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://thechakoffi.com">
+<meta property="og:image" content="https://thechakoffi.com/images/thecha-portrait.jpg">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Thecha KOFFI","jobTitle":"Consultante AI Transformation & Change Management","url":"https://thechakoffi.com","image":"https://thechakoffi.com/images/thecha-portrait.jpg","email":"thechakoffi@gmail.com","telephone":"+33 7 63 99 00 19","sameAs":["https://www.linkedin.com/in/koffi-thecha/"],"knowsAbout":["AI Transformation","Microsoft 365 Copilot","Change Management","Conduite du changement","SharePoint","SAP Fiori"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"EMLV"},{"@type":"CollegeOrUniversity","name":"IIM Digital School"}]}
+</script>
+<style>
+:root{
+  --paper:#F1F2F6; --card:#FFFFFF; --ink:#15172A; --muted:#565B73; --line:rgba(21,23,42,.13);
+  --cobalt:#2E46F0; --cobalt-ink:#FFFFFF; --mark:#FFE15C; --mark-ink:#15172A; --coral:#B8401A;
+  --dot:rgba(21,23,42,.18); --shadow:0 1px 0 rgba(21,23,42,.06), 0 12px 30px -18px rgba(21,23,42,.35);
+  --display:"Avenir Next","Avenir","Segoe UI Variable Display","Segoe UI",system-ui,sans-serif;
+  --body:"Avenir Next","Avenir","Segoe UI",system-ui,-apple-system,sans-serif;
+  --hand:"Bradley Hand","Segoe Print","Chalkboard SE","Comic Sans MS",cursive;
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#0F1020; --card:#181A2E; --ink:#ECEDF6; --muted:#A3A7C0; --line:rgba(236,237,246,.13);
+  --cobalt:#8B98FF; --cobalt-ink:#0F1020; --mark:#E9CC3F; --mark-ink:#0F1020; --coral:#FF8466;
+  --dot:rgba(236,237,246,.16); --shadow:0 1px 0 rgba(0,0,0,.3), 0 14px 34px -18px rgba(0,0,0,.8);
+}}
+:root[data-theme="dark"]{
+  --paper:#0F1020; --card:#181A2E; --ink:#ECEDF6; --muted:#A3A7C0; --line:rgba(236,237,246,.13);
+  --cobalt:#8B98FF; --cobalt-ink:#0F1020; --mark:#E9CC3F; --mark-ink:#0F1020; --coral:#FF8466;
+  --dot:rgba(236,237,246,.16); --shadow:0 1px 0 rgba(0,0,0,.3), 0 14px 34px -18px rgba(0,0,0,.8);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img{max-width:100%;display:block}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--cobalt);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1160px,100% - 48px);margin-inline:auto}
+.label{font-family:var(--mono);font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+h1,h2,h3{font-family:var(--display);line-height:1.08;text-wrap:balance;letter-spacing:-.02em}
+h2{font-size:clamp(30px,4.4vw,50px);font-weight:800;margin:.35em 0 .5em}
+h3{font-size:20px;font-weight:700}
+p{max-width:64ch}
+.hand{font-family:var(--hand);color:var(--coral);font-size:19px;line-height:1.25}
+.hl{background:none;color:var(--cobalt);padding:0}
+section{padding:110px 0;position:relative}
+
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--ink);color:var(--paper);padding:10px 16px;border-radius:3px;text-decoration:none;font-weight:600;transition:top .2s}
+.skip:focus{top:12px}
+/* NAV */
+nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,box-shadow .3s}
+nav.solid{background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}
+.nav-in{display:flex;align-items:center;gap:22px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--display);font-weight:800;letter-spacing:-.01em}
+.logo b{display:grid;place-items:center;width:34px;height:34px;border-radius:3px;background:#2E46F0;color:#FFE15C;font-size:13px;transform:rotate(-4deg);transition:transform .4s}
+.logo:hover b{transform:rotate(8deg) scale(1.06)}
+.logo span{white-space:nowrap}
+@media (max-width:430px){.logo span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.nav-in{gap:12px}}
+.nav-links{display:flex;gap:22px;margin-left:auto;font-size:14.5px}
+.nav-links a{text-decoration:none;color:var(--muted);transition:color .2s}
+.nav-links a:hover{color:var(--ink)}
+.tog{display:flex;border:1px solid var(--line);border-radius:3px;padding:3px;font-family:var(--mono);font-size:12px}
+.tog button{padding:7px 12px;min-width:38px;border-radius:3px;color:var(--muted)}
+.tog button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.theme-btn{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center}
+.theme-btn svg{width:16px;height:16px}
+@media (max-width:860px){.nav-links{display:none}.tog{margin-left:auto}}
+
+/* HERO */
+#hero{min-height:100vh;padding:120px 0 70px;display:flex;align-items:center;overflow:hidden}
+#field{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.25fr .9fr;gap:56px;align-items:center;pointer-events:none}
+.hero-grid a,.hero-grid button{pointer-events:auto}
+.status{display:inline-flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:3px;padding:6px 14px 6px 10px;font-size:13.5px;box-shadow:var(--shadow)}
+.pulse{width:9px;height:9px;border-radius:50%;background:#27B46A;box-shadow:0 0 0 0 rgba(39,180,106,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(39,180,106,0)}100%{box-shadow:0 0 0 0 rgba(39,180,106,0)}}
+.hero-name{font-size:clamp(52px,8.6vw,112px);font-weight:800;letter-spacing:-.045em;line-height:.92;margin:26px 0 18px}
+.hero-name .last{display:inline-block;position:relative}
+.hero-name svg{position:absolute;left:-2%;bottom:-.14em;width:104%;height:.26em;overflow:visible}
+.hero-name svg path{fill:none;stroke:var(--cobalt);stroke-width:7;stroke-linecap:round;stroke-dasharray:620;stroke-dashoffset:620;animation:draw 1.3s .5s cubic-bezier(.6,.1,.2,1) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.hero-title{font-family:var(--display);font-size:clamp(20px,2.3vw,26px);font-weight:600;letter-spacing:-.01em}
+.hero-lead{color:var(--muted);margin:16px 0 30px;font-size:18px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:3px;font-weight:600;text-decoration:none;font-size:15.5px;transition:transform .25s,box-shadow .25s,background .25s}
+.btn-main{background:#2E46F0;color:#fff;box-shadow:0 10px 24px -12px #2E46F0}
+.btn-main:hover{transform:translateY(-2px) rotate(-1deg)}
+.btn-ghost{border:1.5px solid var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:var(--paper)}
+.btn svg{width:16px;height:16px}
+.polaroid{justify-self:center;position:relative;background:#fff;padding:14px 14px 54px;border-radius:4px;box-shadow:0 30px 60px -30px rgba(10,12,30,.55),0 2px 6px rgba(10,12,30,.12);transform:rotate(3deg);transition:transform .6s cubic-bezier(.3,1.4,.5,1);width:min(340px,100%);pointer-events:auto}
+.polaroid:hover{transform:rotate(-1.5deg) scale(1.02)}
+.polaroid img{width:100%;height:auto;aspect-ratio:1/1.05;object-fit:cover;object-position:50% 28%;border-radius:2px;filter:saturate(1.05)}
+.flip{display:block;font:inherit;cursor:pointer;padding:14px 14px 40px;perspective:1400px}
+.flip-inner{position:relative;display:block;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.3,1.3,.5,1)}
+.flip[aria-pressed="true"] .flip-inner{transform:rotateY(180deg)}
+.face{display:block;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.face.back{position:absolute;inset:0;transform:rotateY(180deg);background:#FBFAF6;border-radius:2px;display:grid;place-items:center;padding:30px;text-align:left;background-image:repeating-linear-gradient(transparent 0 33px,rgba(46,70,240,.12) 33px 34px)}
+.back-txt{font-family:var(--hand);font-size:clamp(26px,2.8vw,34px);line-height:1.25;color:#F2603F;transform:rotate(-3deg)}
+.back-txt em{display:block;margin-top:18px;font-style:normal;color:#2E46F0;font-size:.8em;text-align:right}
+.back-txt em::before{content:"— "}
+@media (hover:hover){.flip:hover .flip-inner{transform:rotateY(180deg)}}
+.flip:focus-visible .flip-inner{transform:rotateY(180deg)}
+.flip-hint{position:absolute;right:10px;bottom:10px;width:38px;height:38px;border-radius:50%;background:#FFE15C;color:#15172A;display:grid;place-items:center;box-shadow:0 4px 12px rgba(0,0,0,.25);animation:nudge 2.6s ease-in-out infinite}
+.flip-hint svg{width:18px;height:18px}
+@keyframes nudge{0%,80%,100%{transform:rotate(0)}88%{transform:rotate(-25deg)}94%{transform:rotate(15deg)}}
+.tape{position:absolute;width:110px;height:30px;background:rgba(255,225,92,.75);top:-14px;left:50%;transform:translateX(-50%) rotate(-5deg);mix-blend-mode:multiply;clip-path:polygon(3% 0,97% 4%,100% 50%,96% 100%,4% 96%,0 45%)}
+.note-field{margin-top:30px;max-width:440px;pointer-events:none}
+.note-field .hand{font-size:23px;transform:rotate(-1.5deg);margin-bottom:12px}
+.note-field .hand::before{content:"↖ ";font-family:var(--body);font-weight:700}
+.meter-card{pointer-events:auto;display:flex;align-items:center;gap:16px;background:var(--card);border:1.5px solid var(--ink);border-radius:3px;padding:12px 14px 12px 18px;box-shadow:4px 4px 0 var(--ink);width:fit-content;max-width:100%}
+.meter-card b{font-family:var(--display);font-size:40px;font-weight:800;letter-spacing:-.04em;color:var(--cobalt);line-height:1;min-width:2.6ch;font-variant-numeric:tabular-nums}
+.meter-txt{display:flex;flex-direction:column;gap:8px;font-weight:600;font-size:15px}
+.bar{display:block;width:170px;max-width:40vw;height:8px;border-radius:3px;background:var(--paper);overflow:hidden;border:1px solid var(--line)}
+.bar i{display:block;height:100%;width:0;background:var(--cobalt);border-radius:3px;transition:width .3s}
+.meter-card .reset{width:34px;height:34px;flex:none;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--muted);transition:transform .4s}
+.meter-card .reset:hover{color:var(--ink);transform:rotate(-90deg)}
+.meter-card .reset svg{width:16px;height:16px}
+.adopt-meter{margin-top:6px;font-family:var(--mono);font-size:12.5px;color:var(--muted);letter-spacing:.04em}
+.adopt-meter b{color:var(--cobalt);font-size:15px}
+.scroll-hint{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);font-family:var(--mono);font-size:11px;letter-spacing:.2em;color:var(--muted);text-transform:uppercase}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}.polaroid{width:min(300px,80%)}}
+
+/* STATS */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1.5px solid var(--ink);border-bottom:1px solid var(--line)}
+.stat{padding:30px 22px 26px;border-left:1px solid var(--line)}
+.stat:first-child{border-left:0;padding-left:0}
+.stat strong{display:block;font-family:var(--display);font-size:clamp(38px,5vw,60px);font-weight:800;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
+.stat span{color:var(--muted);font-size:14.5px;display:block;margin-top:10px;max-width:24ch}
+@media (max-width:760px){.stats{grid-template-columns:1fr 1fr}.stat{border-left:0;padding-left:0}}
+
+/* ABOUT */
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.about-big{font-family:var(--display);font-size:clamp(26px,3.2vw,38px);font-weight:700;letter-spacing:-.02em;line-height:1.2}
+.about p+p{margin-top:14px}
+.facts{display:grid;grid-template-columns:130px 1fr;margin-top:22px;border-top:1px solid var(--line)}
+.facts dt,.facts dd{padding:12px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.facts dt{font-family:var(--mono);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding-top:15px}
+@media (max-width:520px){.facts{grid-template-columns:1fr}.facts dt{border-bottom:0;padding-bottom:0}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.chip{border:1px solid var(--line);border-radius:3px;padding:5px 13px;font-size:13.5px;background:var(--card)}
+@media (max-width:860px){.about{grid-template-columns:1fr;gap:30px}}
+
+/* DOMAINS */
+.dom{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.dcard{background:var(--card);border:1px solid var(--line);border-radius:3px;padding:26px 22px;position:relative;overflow:hidden;transition:transform .4s cubic-bezier(.3,1.3,.5,1),border-color .3s;box-shadow:var(--shadow)}
+.dcard:hover{transform:translateY(-6px) rotate(-.6deg);border-color:var(--cobalt)}
+.dcard .ico{width:42px;height:42px;border-radius:3px;background:var(--paper);display:grid;place-items:center;margin-bottom:18px;color:var(--cobalt)}
+.dcard .ico svg{width:22px;height:22px}
+.dcard ul{list-style:none;margin-top:14px;font-size:14.5px;color:var(--muted)}
+.dcard li{padding:5px 0;border-top:1px dashed var(--line)}
+.dcard::after{content:"";position:absolute;width:160px;height:160px;border-radius:50%;background:var(--mark);opacity:0;right:-70px;top:-70px;transition:opacity .4s,transform .6s;transform:scale(.4)}
+.dcard:hover::after{opacity:.35;transform:scale(1)}
+@media (max-width:980px){.dom{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.dom{grid-template-columns:1fr}}
+
+/* EDGE */
+.edge{margin-top:90px}
+.edge-head h2{max-width:18ch}
+.edge-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.ecard{background:var(--card);border:1.5px solid var(--ink);border-radius:3px;padding:28px 24px;box-shadow:5px 5px 0 var(--ink);transition:transform .35s cubic-bezier(.3,1.4,.5,1),box-shadow .35s}
+.ecard:hover{transform:translate(-3px,-3px) rotate(-.5deg);box-shadow:9px 9px 0 var(--cobalt)}
+.eno{font-family:var(--display);font-weight:800;font-size:44px;line-height:1;color:var(--cobalt)}
+.ecard h3{font-size:21px;margin:14px 0 8px}
+.ecard p{color:var(--muted);font-size:15.5px}
+.etags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.etags span{font-size:12.5px;background:var(--paper);border-radius:3px;padding:3px 9px}
+.eq{margin:44px auto 0;max-width:820px;text-align:center}
+.eq blockquote{font-family:var(--hand);font-size:clamp(22px,2.6vw,30px);line-height:1.35;color:var(--coral)}
+.eq figcaption{margin-top:14px;font-size:14px;color:var(--muted)}
+.stars{color:#A86F00;letter-spacing:2px}
+:root[data-theme="dark"] .stars{color:#F2C94C}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .stars{color:#F2C94C}}
+@media (max-width:900px){.edge-grid{grid-template-columns:1fr}}
+/* WORK */
+.work{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;margin-top:40px}
+.case{grid-column:span 2;background:var(--card);border:1px solid var(--line);border-radius:3px;padding:26px;display:flex;flex-direction:column;gap:12px;text-decoration:none;position:relative;transition:transform .35s,box-shadow .35s;box-shadow:var(--shadow)}
+.case.wide{grid-column:span 3}
+.case:hover{transform:translateY(-4px)}
+.case .meta{display:flex;justify-content:space-between;gap:10px;font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.05em}
+.case h3{font-size:22px}
+.case p{font-size:15px;color:var(--muted)}
+.case .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
+.case .tags span{font-size:12px;background:var(--paper);border-radius:3px;padding:3px 8px}
+.case .go{font-weight:600;font-size:14.5px;color:var(--cobalt);display:inline-flex;gap:6px;align-items:center}
+.case .go svg{width:14px;height:14px;transition:transform .3s}
+.case:hover .go svg{transform:translateX(4px)}
+.case.feature{background:#FFFFFF;color:#15172A;border:2px solid #2E46F0;box-shadow:6px 6px 0 #2E46F0}
+.case.feature h3{color:#15172A}
+.case.feature p,.case.feature .meta{color:#4A4F66}
+.case.feature .tags span{background:#EEF0FB;color:#15172A}
+.case.feature .sticker{position:absolute;top:-14px;right:20px;background:var(--mark);color:var(--mark-ink);font-family:var(--hand);font-size:17px;padding:4px 12px;border-radius:4px;transform:rotate(4deg)}
+@media (max-width:900px){.case,.case.wide{grid-column:span 6}}
+
+/* METHOD */
+.path{display:grid;grid-template-columns:repeat(6,1fr);gap:0;margin-top:46px;position:relative}
+.path::before{content:"";position:absolute;left:0;right:0;top:23px;height:2px;background:repeating-linear-gradient(90deg,var(--ink) 0 8px,transparent 8px 14px);opacity:.35}
+.step{padding-right:18px;position:relative}
+.step .n{width:48px;height:48px;border-radius:50%;background:var(--paper);border:2px solid var(--ink);display:grid;place-items:center;font-family:var(--mono);font-weight:700;font-size:14px;position:relative;z-index:1;transition:background .3s,color .3s,transform .4s cubic-bezier(.3,1.5,.5,1)}
+.step:hover .n,.step.active .n{background:var(--cobalt);border-color:var(--cobalt);color:var(--cobalt-ink);transform:scale(1.12) rotate(-6deg)}
+.step h3{margin:18px 0 6px;font-size:18px}
+.step p{font-size:14.5px;color:var(--muted)}
+@media (max-width:900px){.path{grid-template-columns:1fr 1fr;row-gap:34px}.path::before{display:none}}
+
+/* TIMELINE */
+.tl{margin-top:44px}
+.tl-rail{display:flex;gap:10px;flex-wrap:wrap;border-bottom:1.5px solid var(--ink);padding-bottom:16px}
+.tl-rail button{border:1px solid var(--line);border-radius:3px;padding:10px 16px;text-align:left;background:var(--card);transition:all .25s}
+.tl-rail button small{display:block;font-family:var(--mono);font-size:11.5px;color:var(--muted)}
+.tl-rail button strong{font-family:var(--display);font-size:17px}
+.tl-rail button[aria-selected="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink);transform:rotate(-1deg)}
+.tl-rail button[aria-selected="true"] small{color:color-mix(in srgb,var(--paper) 70%,transparent)}
+.tl-panel{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;padding-top:30px;min-height:240px}
+.tl-panel h3{font-size:28px}
+.tl-panel .role{color:var(--cobalt);font-weight:600;margin-top:6px}
+.tl-panel ul{list-style:none}
+.tl-panel li{padding:10px 0 10px 28px;border-bottom:1px dashed var(--line);position:relative;font-size:15.5px}
+.tl-panel li::before{content:"";position:absolute;left:4px;top:19px;width:10px;height:10px;border-radius:50%;border:2px solid var(--cobalt)}
+.tl-panel li b{display:block;font-size:14.5px}
+.more{font-weight:700;color:var(--cobalt);text-decoration:none;border-bottom:2px solid color-mix(in srgb,var(--cobalt) 35%,transparent);padding-bottom:2px}
+.more:hover{border-bottom-color:var(--cobalt)}
+.tl-link{display:inline-block;margin-left:6px;font-weight:600;color:var(--cobalt);text-decoration:none;font-size:14.5px}
+.tl-link:hover{text-decoration:underline}
+.fade-in{animation:fadeIn .5s ease both}
+@keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (max-width:820px){.tl-panel{grid-template-columns:1fr;gap:16px}}
+.edu{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:70px}
+.edu ul{list-style:none}
+.edu li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.edu li small{color:var(--muted);font-family:var(--mono);font-size:12px;white-space:nowrap}
+.edu li a{text-decoration-color:var(--line);text-underline-offset:3px}
+.edu li a:hover{text-decoration-color:var(--cobalt)}
+@media (max-width:820px){.edu{grid-template-columns:1fr}}
+
+/* ROAD */
+.road{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:40px;position:relative;counter-reset:r}
+.road::before{content:"";position:absolute;left:0;right:0;top:15px;height:2px;background:repeating-linear-gradient(90deg,var(--ink) 0 8px,transparent 8px 14px);opacity:.35}
+.road li{position:relative;padding:44px 14px 0 0;display:flex;flex-direction:column;gap:2px}
+.road li::before{content:"";position:absolute;left:0;top:6px;width:20px;height:20px;border-radius:50%;background:var(--paper);border:3px solid var(--cobalt);transition:transform .4s cubic-bezier(.3,1.6,.5,1)}
+.road li:hover::before{transform:scale(1.3)}
+.road li.now::before{background:var(--mark);border-color:var(--ink)}
+.road .ry{font-family:var(--mono);font-size:13px;color:var(--muted)}
+.road b{font-family:var(--display);font-size:22px;letter-spacing:-.02em}
+.road li>span:last-child{font-size:15px;color:var(--muted)}
+.road-links{display:flex;flex-wrap:wrap;gap:24px;margin-top:34px}
+@media (max-width:760px){.road{grid-template-columns:1fr;padding-left:34px}.road::before{left:9px;right:auto;top:0;bottom:0;width:2px;height:auto;background:repeating-linear-gradient(var(--ink) 0 8px,transparent 8px 14px)}.road li{padding:0 0 22px}.road li::before{left:-34px;top:4px}}
+
+/* QUOTES */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.quote{background:var(--card);border:1px solid var(--line);border-radius:3px;padding:30px 26px 24px;position:relative;box-shadow:var(--shadow);transition:transform .5s cubic-bezier(.3,1.4,.5,1)}
+.quote:nth-child(1){transform:rotate(-1.4deg)}.quote:nth-child(2){transform:rotate(.9deg) translateY(16px)}.quote:nth-child(3){transform:rotate(-.6deg)}
+.quote:hover{transform:rotate(0) translateY(-6px) scale(1.02)}
+.quote::before{content:"“";position:absolute;top:-30px;left:16px;font-family:Georgia,serif;font-size:96px;color:var(--cobalt);line-height:1}
+.quote h3{font-size:19px;margin-bottom:12px}
+.quote p{font-size:15px;color:var(--muted)}
+.quote footer{margin-top:18px;display:flex;align-items:center;gap:10px;font-size:13.5px}
+.quote footer i{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--mark);color:var(--mark-ink);font-style:normal;font-family:var(--mono);font-size:11px;font-weight:700}
+@media (max-width:900px){.quotes{grid-template-columns:1fr}.quote:nth-child(n){transform:none}}
+
+/* FAQ */
+.faq{margin-top:34px;border-top:1.5px solid var(--ink)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:22px 0;font-family:var(--display);font-weight:700;font-size:19px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary i{width:28px;height:28px;flex:none;border-radius:50%;border:1.5px solid var(--ink);position:relative;transition:transform .35s,background .3s}
+.faq summary i::before,.faq summary i::after{content:"";position:absolute;left:50%;top:50%;width:11px;height:1.5px;background:currentColor;transform:translate(-50%,-50%)}
+.faq summary i::after{transform:translate(-50%,-50%) rotate(90deg)}
+.faq details[open] summary i{transform:rotate(135deg);background:var(--mark);border-color:var(--mark);color:var(--mark-ink)}
+.faq details p{padding:0 0 22px;color:var(--muted)}
+
+/* CONTACT */
+#contact{padding-bottom:70px}
+.contact-card{background:var(--cobalt);color:var(--cobalt-ink);border-radius:3px;padding:clamp(34px,6vw,70px);position:relative;overflow:hidden}
+.contact-card h2{max-width:15ch;color:inherit}
+.contact-card p{opacity:.85}
+.contact-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:end}
+.contact-links{display:grid;gap:10px}
+.contact-links a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 18px;border-radius:3px;background:color-mix(in srgb,var(--cobalt-ink) 12%,transparent);text-decoration:none;font-weight:600;transition:background .25s,transform .25s}
+.contact-links a:hover{background:color-mix(in srgb,var(--cobalt-ink) 22%,transparent);transform:translateX(4px)}
+.contact-links a small{display:block;font-weight:400;opacity:.92;font-size:13px}
+.contact-links svg{width:18px;height:18px;flex:none}
+.contact-card .hand{color:color-mix(in srgb,var(--mark) 55%,var(--cobalt-ink));font-size:22px;margin-top:18px;display:inline-block;transform:rotate(-2deg)}
+.orb{position:absolute;border-radius:50%;background:var(--mark);opacity:.16;pointer-events:none}
+@media (max-width:860px){.contact-grid{grid-template-columns:1fr}}
+
+footer.site{padding:30px 0 50px;font-size:13.5px;color:var(--muted)}
+footer.site .wrap{display:flex;flex-wrap:wrap;gap:14px 24px;justify-content:space-between}
+footer.site button{text-decoration:underline;text-underline-offset:3px;color:var(--muted)}
+
+:root[data-theme="dark"] .contact-card{background:#2E46F0;color:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .contact-card{background:#2E46F0;color:#fff}}
+:root[data-theme="dark"] .contact-links a{background:rgba(255,255,255,.12)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .contact-links a{background:rgba(255,255,255,.12)}}
+.contact-card .hand{color:#FFE15C!important}
+/* CURSOR */
+.cur-dot,.cur-ring{position:fixed;left:0;top:0;pointer-events:none;z-index:9999;border-radius:50%;opacity:0;transition:opacity .3s}
+.cur-dot{width:8px;height:8px;margin:-4px 0 0 -4px;background:var(--cobalt)}
+.cur-ring{width:38px;height:38px;margin:-19px 0 0 -19px;border:1.5px solid var(--ink);display:grid;place-items:center;transition:opacity .3s,width .3s,height .3s,margin .3s,background .3s,border-color .3s}
+.cur-ring span{font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--mark-ink);opacity:0;transition:opacity .2s}
+html.cur .cur-ring{opacity:1}
+.cur-ring.link{width:56px;height:56px;margin:-28px 0 0 -28px;background:color-mix(in srgb,var(--mark) 45%,transparent);border-color:transparent}
+.cur-ring.read{width:76px;height:76px;margin:-38px 0 0 -38px;background:var(--mark);border-color:transparent}
+.cur-ring.read span{opacity:1}
+.cur-ring.down{transform:scale(.8)}
+
+/* SCROLL AIDS */
+.progress{position:fixed;left:0;top:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--cobalt);z-index:70}
+.dots-nav{position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:40;display:flex;flex-direction:column;gap:12px}
+.dots-nav a{position:relative;display:block;width:10px;height:10px;border-radius:50%;border:1.5px solid var(--ink);opacity:.45;transition:all .3s}
+.dots-nav a.on{background:var(--cobalt);border-color:var(--cobalt);opacity:1;transform:scale(1.3)}
+.dots-nav a span{position:absolute;right:20px;top:50%;transform:translateY(-50%);white-space:nowrap;font-family:var(--mono);font-size:11px;letter-spacing:.06em;background:var(--ink);color:var(--paper);padding:3px 8px;border-radius:3px;opacity:0;pointer-events:none;transition:opacity .2s}
+.dots-nav a:hover{opacity:1}.dots-nav a:hover span{opacity:1}
+.to-top{position:fixed;right:16px;bottom:18px;z-index:40;width:44px;height:44px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;opacity:0;transform:translateY(10px);transition:all .3s;pointer-events:none}
+.to-top.show{opacity:1;transform:none;pointer-events:auto}
+.to-top svg{width:18px;height:18px}
+@media (max-width:900px){.dots-nav{display:none}}
+
+/* MARQUEE */
+.trust{padding:34px 0 30px;overflow:hidden}
+.trust .label{display:block;text-align:center;margin-bottom:22px}
+.marquee{display:flex;width:max-content;animation:marq 38s linear infinite}
+.trust:hover .marquee{animation-play-state:paused}
+.marquee span{text-transform:uppercase;font-family:var(--display);font-weight:800;font-size:clamp(26px,3.4vw,40px);letter-spacing:-.03em;padding:0 34px;color:var(--ink);opacity:.55;white-space:nowrap;transition:opacity .3s,color .3s}
+.marquee span:hover{opacity:1;color:var(--cobalt)}
+.marquee i{align-self:center;width:8px;height:8px;border-radius:50%;background:var(--cobalt);opacity:.5;flex:none}
+.trust .fade{position:relative}
+.trust .fade::before,.trust .fade::after{content:"";position:absolute;top:0;bottom:0;width:120px;z-index:1;pointer-events:none}
+.trust .fade::before{left:0;background:linear-gradient(90deg,var(--paper),transparent)}
+.trust .fade::after{right:0;background:linear-gradient(-90deg,var(--paper),transparent)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* DROPDOWN + MOBILE MENU */
+.dd{position:relative}
+ .dd{display:flex;align-items:center}
+.dd-top{display:flex;align-items:center;gap:5px}
+.dd-top svg{width:12px;height:12px;transition:transform .3s}
+.dd:hover .dd-top svg,.dd:focus-within .dd-top svg{transform:rotate(180deg)}
+.dd-panel{position:absolute;top:calc(100% + 14px);left:50%;transform:translate(-50%,8px);width:340px;background:var(--card);border:1px solid var(--line);border-radius:3px;padding:8px;box-shadow:0 24px 50px -24px rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:all .25s}
+.dd-panel::before{content:"";position:absolute;left:0;right:0;top:-16px;height:16px}
+.dd:hover .dd-panel,.dd:focus-within .dd-panel{opacity:1;pointer-events:auto;transform:translate(-50%,0)}
+.dd-panel a{display:block;padding:10px 12px;border-radius:3px;text-decoration:none;color:var(--ink)}
+.dd-panel a:hover{background:var(--paper)}
+.dd-panel a b{display:block;font-size:14.5px}
+.dd-panel a small{color:var(--muted);font-size:12.5px}
+.burger{display:none;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);place-items:center}
+.burger svg{width:18px;height:18px}
+.mmenu{position:fixed;inset:0;z-index:80;background:var(--paper);padding:90px 28px 40px;overflow:auto;opacity:0;pointer-events:none;transform:translateY(-12px);transition:all .3s}
+.mmenu.open{opacity:1;pointer-events:auto;transform:none}
+.mmenu a{display:block;text-decoration:none;font-family:var(--display);font-weight:800;font-size:30px;letter-spacing:-.02em;padding:8px 0}
+.mmenu .sub a{font-family:var(--body);font-weight:600;font-size:17px;padding:9px 0;border-bottom:1px dashed var(--line)}
+.mmenu .sub{margin:6px 0 16px 4px}
+.mmenu .x{position:absolute;top:18px;right:22px;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center}
+@media (max-width:860px){.burger{display:grid}}
+
+/* REVEAL */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.on{opacity:1;transform:none}
+
+/* DIALOGS + COOKIES */
+dialog{border:0;border-radius:3px;padding:32px;max-width:640px;width:calc(100% - 32px);background:var(--card);color:var(--ink);box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
+dialog::backdrop{background:rgba(10,12,30,.55);backdrop-filter:blur(3px)}
+dialog h2{font-size:26px;margin:0 0 14px}
+dialog h3{font-size:16px;margin:18px 0 4px}
+dialog p,dialog li{font-size:14.5px;color:var(--muted)}
+dialog ul{padding-left:18px}
+dialog .close{margin-top:24px}
+#cookie{position:fixed;right:20px;bottom:20px;z-index:60;max-width:340px;background:var(--card);border:1px solid var(--line);border-radius:3px;padding:18px 18px 16px;box-shadow:0 20px 50px -20px rgba(0,0,0,.5);font-size:14px;display:none}
+#cookie.show{display:block;animation:fadeIn .4s ease}
+#cookie p{color:var(--muted);margin:6px 0 14px}
+#cookie .row{display:flex;gap:8px}
+#cookie .row button{flex:1;padding:9px;border-radius:3px;border:1px solid var(--line);font-weight:600;font-size:13.5px}
+#cookie .row .yes{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+
+@media (prefers-reduced-motion:reduce){
+  .marquee{animation:none!important;flex-wrap:wrap;width:auto;justify-content:center}
+  .marquee span:nth-child(n+21),.marquee i:nth-child(n+21){display:none}
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#approche">Aller au contenu</a>
+
+<nav id="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="#hero"><b>TK</b><span>Thecha KOFFI</span></a>
+    <div class="nav-links">
+      <div class="dd">
+        <a class="dd-top" href="pages/histoire.html"><span data-i18n="navA">À propos</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></a>
+        <div class="dd-panel">
+          <a href="#approche"><b data-i18n="nav1">Approche</b><small data-i18n="nav1s">Ce qui me distingue</small></a>
+          <a href="pages/histoire.html"><b data-i18n="navH">Mon histoire</b><small data-i18n="navHs">Du marketing digital au freelance</small></a>
+          <a href="#parcours"><b data-i18n="nav3">Parcours</b><small>Nexans · Deloitte · Capgemini · KPMG</small></a>
+          <a href="pages/certifications.html"><b data-i18n="navC">Certifications</b><small>Microsoft · ESSEC · Capgemini</small></a>
+          <a href="#faq"><b>FAQ</b><small data-i18n="navQs">Disponibilité, tarif, remote</small></a>
+        </div>
+      </div>
+      <div class="dd">
+        <a class="dd-top" href="#realisations"><span data-i18n="nav2">Projets</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></a>
+        <div class="dd-panel">
+          <a href="projets/copilot.html"><b data-i18n="pj1">Adoption de Microsoft 365 Copilot</b><small data-i18n="pj1s">Horizon · 2026</small></a>
+          <a href="projets/bnp-paribas.html"><b data-i18n="pj2">Déploiement international d'un outil achat</b><small>BNP Paribas CIB · KPMG</small></a>
+          <a href="projets/sanofi.html"><b data-i18n="pj3">Programme de séparation digitale</b><small>Sanofi · KPMG</small></a>
+          <a href="projets/ugap.html"><b data-i18n="pj4">SAP Fiori pour 300+ utilisateurs</b><small>L'UGAP · Capgemini</small></a>
+          <a href="projets/valeo.html"><b data-i18n="pj5">Migration du PLM ENOVIA vers la 3DXP</b><small>Valeo · Capgemini</small></a>
+        </div>
+      </div>
+      <a href="pages/methode.html" data-i18n="navM">Méthode</a>
+      <a href="pages/formats.html" data-i18n="navF">Offres</a>
+      <a href="#contact" data-i18n="nav5">Contact</a>
+    </div>
+    <div class="tog" role="group" aria-label="Langue / Language">
+      <button data-lang="fr" aria-pressed="true">FR</button>
+      <button data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mmenu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+    <button class="theme-btn" id="themeBtn" aria-label="Changer de thème"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+  </div>
+</nav>
+<div class="progress" id="progress"></div>
+<div class="mmenu" id="mmenu" aria-hidden="true">
+  <button class="x" id="mclose" aria-label="Fermer"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <a href="pages/histoire.html" data-i18n="navA">À propos</a>
+  <div class="sub">
+    <a href="#approche" data-i18n="nav1">Approche</a>
+    <a href="pages/histoire.html" data-i18n="navH">Mon histoire</a>
+    <a href="#parcours" data-i18n="nav3">Parcours</a>
+    <a href="pages/certifications.html" data-i18n="navC">Certifications</a>
+    <a href="#faq">FAQ</a>
+  </div>
+  <a href="#realisations" data-i18n="nav2">Projets</a>
+  <div class="sub">
+    <a href="projets/copilot.html" data-i18n="pj1">Adoption de Microsoft 365 Copilot</a>
+    <a href="projets/bnp-paribas.html" data-i18n="pj2">Déploiement international d'un outil achat</a>
+    <a href="projets/sanofi.html" data-i18n="pj3">Programme de séparation digitale</a>
+    <a href="projets/ugap.html" data-i18n="pj4">SAP Fiori pour 300+ utilisateurs</a>
+    <a href="projets/valeo.html" data-i18n="pj5">Migration du PLM ENOVIA vers la 3DXP</a>
+  </div>
+  <a href="pages/methode.html" data-i18n="navM">Méthode</a>
+  <a href="pages/formats.html" data-i18n="navF">Offres</a>
+  <a href="#contact" data-i18n="nav5">Contact</a>
+</div>
+<nav class="dots-nav" aria-label="Sections">
+  <a href="#hero"><span>Thecha KOFFI</span></a>
+  <a href="#approche"><span data-i18n="nav1">Approche</span></a>
+  <a href="#realisations"><span data-i18n="nav2">Projets</span></a>
+  <a href="#methode"><span data-i18n="mK">Méthode</span></a>
+  <a href="#parcours"><span data-i18n="nav3">Parcours</span></a>
+  <a href="#temoignages"><span data-i18n="qK">Témoignages</span></a>
+  <a href="#contact"><span data-i18n="nav5">Contact</span></a>
+</nav>
+<button class="to-top" id="toTop" aria-label="Revenir en haut"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+<div class="cur-ring" id="curRing" aria-hidden="true"><span data-i18n="curRead">Lire</span></div>
+<div class="cur-dot" id="curDot" aria-hidden="true"></div>
+
+<main>
+<section id="hero">
+  <canvas id="field" aria-hidden="true"></canvas>
+  <div class="wrap hero-grid">
+    <div id="heroText">
+      <span class="status"><i class="pulse"></i><span data-i18n="status">Disponible à partir de janvier 2027</span></span>
+      <h1 class="hero-name">Thecha<br><span class="last">KOFFI<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 13 C 60 4, 120 18, 180 9 S 270 6, 296 12"/></svg></span></h1>
+      <p class="hero-title" data-i18n="title">Consultante AI Transformation &amp; Change Management</p>
+      <p class="hero-lead" data-i18n="lead">J'aide les équipes à adopter vraiment leurs nouveaux outils, de Microsoft 365 Copilot à SAP. Pas sur le papier&nbsp;: au quotidien.</p>
+      <div class="ctas">
+        <a class="btn btn-main" href="#contact"><span data-i18n="cta1">Discuter d'une mission</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost" href="#realisations" data-i18n="cta2">Voir mes projets</a>
+      </div>
+      <div class="note-field">
+        <p class="hand" data-i18n="fieldnote">Passez la souris sur les points&nbsp;: c'est comme ça que l'adoption se propage.</p>
+        <div class="meter-card">
+          <b id="pct">0 %</b>
+          <div class="meter-txt"><span data-i18n="meter">de l'équipe embarquée</span><span class="bar"><i id="bar"></i></span></div>
+          <button class="reset" id="reset" aria-label="Recommencer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></button>
+        </div>
+      </div>
+    </div>
+    <button class="polaroid flip" id="flip" aria-pressed="false" aria-label="Retourner la photo">
+      <span class="tape" aria-hidden="true"></span>
+      <span class="flip-inner">
+        <span class="face front"><img src="images/thecha-portrait.jpg" alt="Portrait de Thecha KOFFI" width="1100" height="779" fetchpriority="high"><span class="flip-hint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16"/><path d="M3 21v-5h5"/></svg></span></span>
+        <span class="face back"><span class="back-txt" data-i18n="flipBack">Un café, 30&nbsp;minutes, et on sait par où commencer.<em>Thecha</em></span></span>
+      </span>
+    </button>
+  </div>
+  <span class="scroll-hint" aria-hidden="true">scroll</span>
+</section>
+
+<section style="padding-top:20px;padding-bottom:40px">
+  <div class="wrap stats rv">
+    <div class="stat"><strong data-count="6">0</strong><span data-i18n="s1">ans de conseil chez KPMG, Capgemini et Deloitte</span></div>
+    <div class="stat"><strong data-count="130" data-plus>0</strong><span data-i18n="s2">collaborateurs accompagnés sur Microsoft 365 Copilot, 6 sites</span></div>
+    <div class="stat"><strong data-count="300" data-plus>0</strong><span data-i18n="s3">utilisateurs accompagnés sur un déploiement SAP Fiori</span></div>
+    <div class="stat"><strong data-count="5">0</strong><span data-i18n="s4">grands comptes accompagnés en mission</span></div>
+  </div>
+</section>
+
+<section class="trust" aria-label="Ils m'ont fait confiance">
+  <span class="label" data-i18n="trustK">Ils m'ont fait confiance</span>
+  <div class="fade"><div class="marquee" aria-hidden="true"><span>Horizon</span><i></i><span>BNP Paribas</span><i></i><span>Sanofi</span><i></i><span>L'Oréal</span><i></i><span>Valeo</span><i></i><span>L'UGAP</span><i></i><span>Ministère des Armées</span><i></i><span>NSI France</span><i></i><span>KPMG</span><i></i><span>Capgemini</span><i></i><span>Deloitte</span><i></i><span>Horizon</span><i></i><span>BNP Paribas</span><i></i><span>Sanofi</span><i></i><span>L'Oréal</span><i></i><span>Valeo</span><i></i><span>L'UGAP</span><i></i><span>Ministère des Armées</span><i></i><span>NSI France</span><i></i><span>KPMG</span><i></i><span>Capgemini</span><i></i><span>Deloitte</span><i></i></div></div>
+  <p class="sr-only" style="position:absolute;left:-9999px">Horizon, BNP Paribas, Sanofi, L'Oréal, Valeo, L'UGAP, Ministère des Armées, NSI France, KPMG, Capgemini, Deloitte</p>
+</section>
+
+<section id="approche">
+  <div class="wrap about">
+    <div class="rv">
+      <span class="label" data-i18n="aboutK">À propos</span>
+      <h2 data-i18n="aboutH">L'humain au cœur du digital</h2>
+      <p class="hand" style="transform:rotate(-2deg);display:inline-block" data-i18n="aboutNote">ma conviction depuis le premier jour</p>
+    </div>
+    <div class="rv">
+      <p class="about-big" data-i18n="aboutBig">Un outil ne transforme rien tant que les équipes ne <mark class="hl">l'utilisent pas vraiment</mark>.</p>
+      <p style="margin-top:22px" data-i18n="aboutP1">Consultante freelance, je pilote le déploiement et l'adoption d'outils numériques, en français comme en anglais, sur un site ou dans plusieurs pays.</p>
+      <dl class="facts">
+        <dt data-i18n="fa1">Outils</dt><dd>Microsoft 365 Copilot · SharePoint · SAP Fiori · PLM · Jira · Confluence · Vyond</dd>
+        <dt data-i18n="fa4">Points forts</dt><dd data-i18n="fa4v">Cadrage, analyse d'impacts, coordination IT et métiers, formation, KPI d'adoption</dd>
+      </dl>
+    </div>
+  </div>
+
+  <div class="wrap edge">
+    <div class="edge-head rv">
+      <span class="label" data-i18n="edgeK">Ce qui me distingue</span>
+      <h2 data-i18n="edgeH">À l'aise avec les outils, à l'aise avec les gens</h2>
+    </div>
+    <div class="edge-grid">
+      <article class="ecard rv">
+        <span class="eno">01</span>
+        <h3 data-i18n="e1h">Je prends en main les outils, vite</h3>
+        <p data-i18n="e1p">J'apprends l'outil avant de l'expliquer. Sur ma dernière mission, j'ai créé 28 agents Copilot.</p>
+        <div class="etags"><span>Copilot</span><span>SAP Fiori</span><span>3DXP</span><span>SharePoint</span><span>Vyond</span><span>Camtasia</span><span>Data Studio</span><span>Jira</span></div>
+      </article>
+      <article class="ecard rv">
+        <span class="eno">02</span>
+        <h3 data-i18n="e2h">Je parle à chaque métier</h3>
+        <p data-i18n="e2p">R&amp;D, achats, commerce, IT&nbsp;: chaque équipe a son vocabulaire et ses contraintes. J'adapte le message, le format et le rythme.</p>
+        <div class="etags"><span>R&amp;D</span><span data-i18n="t2a">Achats</span><span data-i18n="t2b">Commerce</span><span>IT</span><span>PMO</span></div>
+      </article>
+      <article class="ecard rv">
+        <span class="eno">03</span>
+        <h3 data-i18n="e3h">Je sais parler aux directions</h3>
+        <p data-i18n="e3p">Comités de pilotage, reporting exécutif, échanges avec la Direction et la DSI&nbsp;: je traduis le terrain en décisions.</p>
+        <div class="etags"><span data-i18n="t3a">Comités de pilotage</span><span data-i18n="t3b">Reporting exécutif</span><span data-i18n="t3c">Direction et DSI</span></div>
+      </article>
+    </div>
+    <figure class="eq rv">
+      <blockquote data-i18n="eqT">« Elle a su rapidement appréhender un écosystème projet complexe, comprendre les rôles de chaque acteur et adapter sa communication et sa posture en fonction des interlocuteurs. »</blockquote>
+      <figcaption><span class="stars" aria-label="5 sur 5">★★★★★</span> <span data-i18n="eqA">Product Owner · Valeo · recommandation, décembre 2026</span></figcaption>
+    </figure>
+  </div>
+
+  <div class="wrap">
+    <div class="dom">
+      <article class="dcard rv">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.6L18.5 9l-4.6 1.9L12 15.5l-1.9-4.6L5.5 9l4.6-1.4z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></div>
+        <h3 data-i18n="d1">Adoption de l'IA</h3>
+        <ul data-i18n="d1l"><li>Stratégie d'adoption IA</li><li>Microsoft 365 Copilot et agents</li><li>Identification des cas d'usage</li><li>Mesure de la valeur et de l'usage</li></ul>
+      </article>
+      <article class="dcard rv">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c.6-3.3 3-5.2 6-5.2s5.4 1.9 6 5.2"/><path d="M16 4.5a3 3 0 0 1 0 6M18 14.8c1.6.6 2.7 2 3 4.2"/></svg></div>
+        <h3 data-i18n="d2">Conduite du changement</h3>
+        <ul data-i18n="d2l"><li>Stratégie de changement</li><li>Analyse d'impacts</li><li>Plans de communication</li><li>Accompagnement terrain</li></ul>
+      </article>
+      <article class="dcard rv">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5M4 19h16"/><path d="M8 15l3.5-4 3 2.5L20 7"/></svg></div>
+        <h3 data-i18n="d3">Pilotage de déploiement</h3>
+        <ul data-i18n="d3l"><li>Cadrage et gouvernance</li><li>Coordination métier et IT</li><li>Risques et reporting</li><li>Suivi jusqu'au go-live</li></ul>
+      </article>
+      <article class="dcard rv">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M10 9l4 2-4 2z"/><path d="M8 21h8"/></svg></div>
+        <h3 data-i18n="d4">Formation et contenus</h3>
+        <ul data-i18n="d4l"><li>Formations et ateliers</li><li>Guides utilisateurs</li><li>Tutoriels vidéo (Vyond)</li><li>Coaching individuel</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="realisations" style="padding-top:40px">
+  <div class="wrap">
+    <span class="label rv" data-i18n="workK">Projets</span>
+    <h2 class="rv" data-i18n="workH">Des projets réels, sur le terrain</h2>
+    <div class="work">
+      <a class="case feature wide rv" href="projets/copilot.html" data-cursor="read">
+        <span class="sticker" data-i18n="newSticker">dernière mission</span>
+        <div class="meta"><span data-i18n="w1m">Automobile · 2026</span><span>Tekoah</span></div>
+        <h3 data-i18n="w1h">Adoption de Microsoft 365 Copilot sur 6 sites</h3>
+        <p data-i18n="w1p">Horizon, distributeur BMW et MINI. Pilotage de l'adoption auprès de 130+ collaborateurs&nbsp;: formations, ateliers, coaching individuel. Cartographie de 9 parcours métier, 28 agents Copilot créés, suivi des KPI et 4 opportunités de déploiement identifiées avec la Direction et la DSI.</p>
+        <div class="tags"><span>Copilot</span><span data-i18n="tagAgents">Agents</span><span data-i18n="tagTraining">Formation</span><span>KPI</span></div>
+        <span class="go" style="color:#2E46F0"><span data-i18n="read">Découvrir le projet</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="case wide rv" href="projets/bnp-paribas.html" data-cursor="read">
+        <div class="meta"><span data-i18n="w2m">Finance · 2024–2026</span><span>KPMG</span></div>
+        <h3 data-i18n="w2h">Déploiement international d'un outil achat</h3>
+        <p data-i18n="w2p">BNP Paribas CIB. Pilotage du déploiement de PWISE sur plusieurs pays jusqu'au go-live. Coordination des équipes métiers et IT en anglais, gouvernance et reporting.</p>
+        <div class="tags"><span>PMO</span><span data-i18n="tagGov">Gouvernance</span><span>UAT</span></div>
+        <span class="go"><span data-i18n="read">Découvrir le projet</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="case rv" href="projets/sanofi.html" data-cursor="read">
+        <div class="meta"><span data-i18n="w3m">Pharma · KPMG</span></div>
+        <h3 data-i18n="w3h">Programme de séparation digitale</h3>
+        <p data-i18n="w3p">Sanofi. Support au pilotage d'un programme international, en anglais&nbsp;: risques, dépendances, reporting.</p>
+        <span class="go"><span data-i18n="read">Découvrir le projet</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="case rv" href="projets/ugap.html" data-cursor="read">
+        <div class="meta"><span data-i18n="w4m">Secteur public · Capgemini</span></div>
+        <h3 data-i18n="w4h">SAP Fiori pour 300+ utilisateurs</h3>
+        <p data-i18n="w4p">L'UGAP. Pilotage du changement pour des utilisateurs internes et externes&nbsp;: formations, ateliers, KPI d'adoption, retours utilisateurs.</p>
+        <div class="tags"><span>SAP Fiori</span><span data-i18n="tagTraining">Formation</span></div>
+        <span class="go"><span data-i18n="read">Découvrir le projet</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="case rv" href="projets/valeo.html" data-cursor="read">
+        <div class="meta"><span data-i18n="w5m">Industrie · Capgemini</span></div>
+        <h3 data-i18n="w5h">Migration du PLM ENOVIA vers la 3DXP</h3>
+        <p data-i18n="w5p">Valeo. Analyse d'impacts et accompagnement des équipes R&amp;D et IT. Guides utilisateurs, tutoriels Vyond, espace SharePoint.</p>
+        <span class="go"><span data-i18n="read">Découvrir le projet</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="methode" style="padding-top:40px">
+  <div class="wrap">
+    <span class="label rv" data-i18n="mK">Méthode</span>
+    <h2 class="rv" data-i18n="mH">Six étapes, de la première réunion à l'usage réel</h2>
+    <div class="path">
+      <div class="step rv"><div class="n">01</div><h3 data-i18n="m1">Diagnostiquer</h3><p data-i18n="m1p">Comprendre les enjeux, les populations et les résistances. Cartographier les impacts.</p></div>
+      <div class="step rv"><div class="n">02</div><h3 data-i18n="m2">Prioriser</h3><p data-i18n="m2p">Choisir les cas d'usage, les équipes clés et les leviers à activer en premier.</p></div>
+      <div class="step rv"><div class="n">03</div><h3 data-i18n="m3">Concevoir</h3><p data-i18n="m3p">Stratégie d'adoption, plan de communication, parcours de formation, KPI d'usage.</p></div>
+      <div class="step rv"><div class="n">04</div><h3 data-i18n="m4">Déployer</h3><p data-i18n="m4p">Animer les formations et soutenir les équipes lors des premiers usages.</p></div>
+      <div class="step rv"><div class="n">05</div><h3 data-i18n="m5">Mesurer</h3><p data-i18n="m5p">Suivre l'usage réel, repérer les frictions et ajuster le plan.</p></div>
+      <div class="step rv"><div class="n">06</div><h3 data-i18n="m6">Capitaliser</h3><p data-i18n="m6p">Transmettre aux relais internes et étendre à d'autres équipes ou outils.</p></div>
+    </div>
+    <p style="margin-top:34px"><a class="more" href="pages/methode.html" data-i18n="moreM">Voir la méthode en détail →</a></p>
+  </div>
+</section>
+
+<section id="parcours" style="padding-top:40px">
+  <div class="wrap">
+    <span class="label rv" data-i18n="pK">Parcours</span>
+    <h2 class="rv" data-i18n="pH2">Du marketing digital au freelance</h2>
+    <ol class="road rv">
+      <li><span class="ry">2019</span><b>Nexans</b><span data-i18n="r1">Communication externe</span></li>
+      <li><span class="ry">2020</span><b>Deloitte</b><span data-i18n="r2">Transformation digitale</span></li>
+      <li><span class="ry">2022</span><b>Capgemini</b><span data-i18n="r3">Conduite du changement</span></li>
+      <li><span class="ry">2024</span><b>KPMG</b><span data-i18n="r4">Chef de projet IT / PMO</span></li>
+      <li class="now"><span class="ry">2026</span><b>Freelance</b><span data-i18n="r5">Adoption de l'IA</span></li>
+    </ol>
+    <p class="rv road-links"><a class="more" href="pages/histoire.html" data-i18n="moreH">Lire mon histoire →</a><a class="more" href="pages/certifications.html" data-i18n="moreC">Toutes les certifications →</a></p>
+  </div>
+</section>
+
+<section id="temoignages" style="padding-top:40px">
+  <div class="wrap">
+    <span class="label rv" data-i18n="qK">Témoignages</span>
+    <h2 class="rv" data-i18n="qH">Ce que disent mes clients</h2>
+    <div class="quotes">
+      <blockquote class="quote rv"><h3 data-i18n="q1h">« Un véritable atout pour stabiliser la mission et rassurer le client »</h3><p data-i18n="q1p">Thecha a rapidement pris en main des sujets complexes dans un contexte exigeant, apportant autonomie, rigueur et stabilité à l'équipe projet.</p><footer><i>BNP</i><span data-i18n="q1a">Transformation Digitale · BNP Paribas</span></footer></blockquote>
+      <blockquote class="quote rv"><h3 data-i18n="q2h">« Un engagement fort et une montée en puissance remarquable »</h3><p data-i18n="q2p">Dans un programme international à forte intensité, Thecha s'est intégrée rapidement et a contribué avec leadership et sens du delivery.</p><footer><i>SNF</i><span data-i18n="q2a">PMO Programme · Sanofi</span></footer></blockquote>
+      <blockquote class="quote rv"><h3 data-i18n="q3h">« Une stratégie change encore utilisée aujourd'hui »</h3><p data-i18n="q3p">Thecha a su structurer la stratégie change et piloter l'adoption dans un environnement exigeant, avec assertivité et excellent relationnel.</p><footer><i>VLO</i><span data-i18n="q3a">Change Management · Valeo</span></footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:70px">
+  <div class="wrap" style="max-width:860px">
+    <span class="label rv">FAQ</span>
+    <h2 class="rv" data-i18n="fH">Ce que l'on me demande souvent</h2>
+    <div class="faq rv">
+      <details><summary><span data-i18n="f1">Quelle est votre disponibilité&nbsp;?</span><i aria-hidden="true"></i></summary><p data-i18n="f1p">Je suis disponible à partir de janvier 2027. Pour une mission longue, le mieux est d'échanger dès que votre projet est identifié.</p></details>
+      <details><summary><span data-i18n="f2">Travaillez-vous à distance&nbsp;?</span><i aria-hidden="true"></i></summary><p data-i18n="f2p">Oui&nbsp;: sur site, à distance ou en hybride, selon votre organisation. J'interviens aussi sur des projets internationaux, en anglais, sur plusieurs sites ou plusieurs pays.</p></details>
+      <details><summary><span data-i18n="f3">Quel est votre tarif journalier&nbsp;?</span><i aria-hidden="true"></i></summary><p data-i18n="f3p">Il dépend du périmètre et des modalités de la mission. Un premier échange de 30 minutes suffit pour vous faire une proposition adaptée.</p></details>
+      <details><summary><span data-i18n="f4">Intervenez-vous sur l'IA et Microsoft Copilot&nbsp;?</span><i aria-hidden="true"></i></summary><p data-i18n="f4p">Oui. Je viens d'accompagner l'adoption de Microsoft 365 Copilot sur 6 sites&nbsp;: stratégie d'adoption, cas d'usage, formations, agents Copilot et mesure de l'usage.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:60px">
+  <div class="wrap">
+    <div class="contact-card rv">
+      <span class="orb" style="width:340px;height:340px;right:-90px;top:-120px"></span>
+      <span class="orb" style="width:120px;height:120px;right:30%;bottom:-50px"></span>
+      <div class="contact-grid">
+        <div>
+          <span class="label" style="color:inherit;opacity:.92">Contact</span>
+          <h2 data-i18n="cH">Votre prochain déploiement mérite d'être adopté.</h2>
+          <p data-i18n="cP">Missions freelance · conduite du changement · adoption de l'IA · Paris, remote, international.</p>
+          <span class="hand" data-i18n="cNote">30 minutes suffisent pour cadrer votre besoin</span>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:thechakoffi@gmail.com"><span>E-mail<small>thechakoffi@gmail.com</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a href="https://www.linkedin.com/in/koffi-thecha/" target="_blank" rel="noopener"><span>LinkedIn<small>linkedin.com/in/koffi-thecha</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          <a href="https://calendly.com/thechakoffi/30min" target="_blank" rel="noopener"><span data-i18n="cCal">Réserver 30 minutes<small>Calendly</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          <a href="tel:+33763990019"><span data-i18n="cTel">Téléphone<small>+33 7 63 99 00 19</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a href="cv/CV_Thecha_KOFFI_FR.pdf" id="cvLink" target="_blank" rel="noopener"><span data-i18n="cCv">Voir mon CV<small>PDF · 2 pages</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>© 2026 Thecha KOFFI · TEKOAH</span>
+    <span style="display:flex;gap:18px">
+      <button data-open="dlgLegal" data-i18n="legal">Mentions légales</button>
+      <button data-open="dlgPrivacy" data-i18n="privacy">Confidentialité</button>
+      <button id="cookieLink">Cookies</button>
+    </span>
+  </div>
+</footer>
+
+<dialog id="dlgLegal">
+  <h2>Mentions légales</h2>
+  <h3>Éditeur du site</h3><p>Thecha KOFFI, consultante indépendante · France · thechakoffi@gmail.com</p>
+  <h3>Hébergement</h3><p>Ce site est hébergé par GitHub Pages&nbsp;: GitHub, Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, États-Unis. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">Politique de confidentialité GitHub</a>.</p>
+  <h3>Propriété intellectuelle</h3><p>L'ensemble du contenu de ce site (textes, visuels, structure) est la propriété exclusive de Thecha KOFFI — TEKOAH. Toute reproduction, même partielle, est interdite sans autorisation préalable écrite.</p>
+  <h3>Responsabilité</h3><p>L'éditeur s'efforce d'assurer l'exactitude des informations publiées sur ce site mais ne saurait être tenu responsable des erreurs, omissions ou de l'indisponibilité du site.</p>
+  <h3>Droit applicable</h3><p>Ce site est soumis au droit français. Tout litige relatif à son utilisation relève de la compétence des tribunaux français.</p>
+  <form method="dialog"><button class="btn btn-ghost close">Fermer</button></form>
+</dialog>
+<dialog id="dlgPrivacy">
+  <h2>Politique de confidentialité</h2>
+  <p>Dernière mise à jour&nbsp;: décembre 2026. Conformément au RGPD (UE 2016/679) et à la loi Informatique et Libertés, voici comment sont traitées vos données sur ce site.</p>
+  <h3>Responsable du traitement</h3><p>Thecha KOFFI · thechakoffi@gmail.com</p>
+  <h3>Données collectées</h3><p>Ce site collecte uniquement des données de navigation anonymisées via Google Analytics (Google LLC)&nbsp;: pages visitées et durée des visites, pays et langue du navigateur, type d'appareil et navigateur, source de trafic. L'anonymisation IP est activée. Aucune donnée permettant de vous identifier personnellement n'est collectée.</p>
+  <h3>Finalité et base légale</h3><p>Mesurer l'audience du site et améliorer son contenu. Base légale&nbsp;: votre consentement (art. 6.1.a du RGPD), recueilli via le bandeau cookies.</p>
+  <h3>Durée de conservation</h3><p>13 mois maximum, conformément aux recommandations de la CNIL.</p>
+  <h3>Transfert de données</h3><p>Google Analytics peut transférer des données hors de l'Union européenne. Google LLC est certifié conforme au cadre UE–États-Unis (Data Privacy Framework). Aucune donnée n'est vendue à des tiers.</p>
+  <h3>Vos droits</h3><ul><li>Droit d'accès, de rectification et d'effacement</li><li>Droit d'opposition</li><li>Droit au retrait du consentement, via le lien « Cookies » en bas de page</li></ul>
+  <p>Pour exercer ces droits&nbsp;: thechakoffi@gmail.com. Réponse sous 30 jours. Vous pouvez aussi introduire une réclamation auprès de la <a href="https://www.cnil.fr" target="_blank" rel="noopener">CNIL</a>.</p>
+  <h3>Cookies</h3><p>Ce site utilise des cookies analytiques (Google Analytics) uniquement avec votre consentement. Aucun cookie publicitaire.</p>
+  <form method="dialog"><button class="btn btn-ghost close">Fermer</button></form>
+</dialog>
+
+<div id="cookie" role="dialog" aria-live="polite" aria-label="Cookies">
+  <strong data-i18n="ckT">Un petit cookie ?</strong>
+  <p data-i18n="ckP">Seulement pour mesurer l'audience du site, de façon anonyme. Rien de publicitaire.</p>
+  <div class="row"><button id="ckNo" data-i18n="ckNo">Refuser</button><button class="yes" id="ckYes" data-i18n="ckYes">Accepter</button></div>
+</div>
+
+<script>
+/* ---------- i18n ---------- */
+const EN = {
+  nav1:"Approach",nav2:"Projects",pH2:"From digital marketing to freelance",r1:"External communication",r2:"Digital transformation",r3:"Change management",r4:"IT Project Manager / PMO",r5:"AI adoption",nav1s:"What sets me apart",pj1s:"Horizon · 2026",edgeK:"What sets me apart",edgeH:"At ease with tools, at ease with people",e1h:"I pick up tools fast",e1p:"I learn the tool before I explain it. On my last mission, I built 28 Copilot agents.",e2h:"I speak every team's language",e2p:"R&amp;D, procurement, sales, IT: each team has its own vocabulary and constraints. I adapt the message, the format and the pace.",t2a:"Procurement",t2b:"Sales",e3h:"I know how to talk to leadership",e3p:"Steering committees, executive reporting, discussions with leadership and IT: I turn field reality into decisions.",t3a:"Steering committees",t3b:"Executive reporting",t3c:"Leadership and IT",eqT:"“She quickly grasped a complex project ecosystem, understood each stakeholder's role and adapted her communication and stance to each person.”",eqA:"Product Owner · Valeo · recommendation, December 2026",navM:"Method",navF:"Services",navA:"About",navH:"My story",navHs:"From digital marketing to freelance",navC:"Certifications",navQs:"Availability, rate, remote",moreM:"See the method in detail →",moreH:"Read my story →",moreC:"All certifications →",pj1:"Microsoft 365 Copilot adoption",pj2:"International rollout of a procurement tool",pj3:"Digital separation programme",pj4:"SAP Fiori for 300+ users",pj5:"PLM migration from ENOVIA to 3DXP",trustK:"They trusted me",curRead:"Read",nav3:"Career",nav4:"FAQ",nav5:"Contact",
+  status:"Available from January 2027",
+  title:"AI Transformation &amp; Change Management Consultant",
+  lead:"I help teams truly adopt their new tools, from Microsoft 365 Copilot to SAP. Not on paper: in their daily work.",
+  cta1:"Discuss a project",cta2:"See my projects",flipBack:"A coffee, 30 minutes, and we know where to start.<em>Thecha</em>",cTel:"Phone<small>+33 7 63 99 00 19</small>",
+  fieldnote:"Move your mouse over the dots: this is how adoption spreads.",meter:"of the team on board",
+  s1:"years of consulting at KPMG, Capgemini and Deloitte",s2:"employees supported on Microsoft 365 Copilot, 6 sites",s3:"users supported on an SAP Fiori rollout",s4:"key accounts supported on missions",
+  aboutK:"About",aboutH:"People at the heart of digital",aboutNote:"my conviction from day one",
+  aboutBig:"A tool changes nothing until teams <mark class=\"hl on\">actually use it</mark>.",
+  aboutP1:"As a freelance consultant, I lead the rollout and adoption of digital tools, in French or English, on one site or across several countries.",
+  fa1:"Tools",fa2:"Clients",fa2v:"BNP Paribas · Sanofi · L'Oréal · Valeo · UGAP",fa3:"Background",fa4:"Strengths",fa4v:"Scoping, impact analysis, IT and business coordination, training, adoption KPIs",
+  chip1:"Impact analysis",chip2:"Adoption KPIs",
+  d1:"AI adoption",d1l:"<li>AI adoption strategy</li><li>Microsoft 365 Copilot and agents</li><li>Use case identification</li><li>Measuring value and usage</li>",
+  d2:"Change management",d2l:"<li>Change strategy</li><li>Impact analysis</li><li>Communication plans</li><li>Field support</li>",
+  d3:"Rollout management",d3l:"<li>Scoping and governance</li><li>Business and IT coordination</li><li>Risks and reporting</li><li>Follow-up to go-live</li>",
+  d4:"Training and content",d4l:"<li>Training and workshops</li><li>User guides</li><li>Video tutorials (Vyond)</li><li>One-to-one coaching</li>",
+  workK:"Projects",workH:"Real projects, on the ground",newSticker:"latest mission",
+  w1m:"Automotive · 2026",w1h:"Microsoft 365 Copilot adoption across 6 sites",
+  w1p:"Horizon, a BMW and MINI dealer. Led adoption for 130+ employees: training, workshops, one-to-one coaching. Mapped 9 business journeys, built 28 Copilot agents, tracked KPIs and identified 4 rollout opportunities with leadership and IT.",
+  tagAgents:"Agents",tagTraining:"Training",tagGov:"Governance",read:"Discover the project",
+  w2m:"Finance · 2024–2026",w2h:"International rollout of a procurement tool",w2p:"BNP Paribas CIB. Led the PWISE rollout across several countries through go-live. Coordinated business and IT teams in English, governance and reporting.",
+  w3m:"Pharma · KPMG",w3h:"Digital separation programme",w3p:"Sanofi. Supported the management of an international programme, in English: risks, dependencies, reporting.",
+  w4m:"Public sector · Capgemini",w4h:"SAP Fiori for 300+ users",w4p:"UGAP. Led change for internal and external users: training, workshops, adoption KPIs, user feedback.",
+  w5m:"Industry · Capgemini",w5h:"PLM migration from ENOVIA to 3DXP",w5p:"Valeo. Impact analysis and support for R&amp;D and IT teams. User guides, Vyond tutorials, SharePoint workspace.",
+  mK:"Method",mH:"Six steps, from the first meeting to real usage",
+  m1:"Diagnose",m1p:"Understand the stakes, the user groups and the resistance. Map the impacts.",
+  m2:"Prioritise",m2p:"Choose the use cases, key teams and the levers to pull first.",
+  m3:"Design",m3p:"Adoption strategy, communication plan, training paths, usage KPIs.",
+  m4:"Deploy",m4p:"Run the training and support teams through their first uses.",
+  m5:"Measure",m5p:"Track real usage, spot friction points and adjust the plan.",
+  m6:"Embed",m6p:"Hand over to internal champions and extend to other teams or tools.",
+  pK:"Career",pH:"Six years of consulting, four chapters",
+  eduK:"Education",e1:"Grande École Master's, Digital Marketing &amp; Data Analytics · EMLV and IIM Digital School",e2:"Erasmus year: HEIG-VD (Switzerland), then digital marketing at Nannuka (Greece)",e3:"Undergraduate programme · EMLV, Paris",
+  certK:"Certifications",c1:"Implement Microsoft 365 Copilot",c2:"Introduction to AI and generative agents",c3:"Agentic AI enterprise solutions",c4:"Responsible design of digital services",c6:"Succeeding in Change · ESSEC",
+  qK:"Testimonials",qH:"What my clients say",
+  q1h:"“A real asset to stabilise the mission and reassure the client”",q1p:"Thecha quickly took ownership of complex topics in a demanding context, bringing autonomy, rigour and stability to the project team.",q1a:"Digital Transformation · BNP Paribas",
+  q2h:"“Strong commitment and a remarkable ramp-up”",q2p:"In a high-intensity international programme, Thecha integrated quickly and contributed with leadership and a strong sense of delivery.",q2a:"Programme PMO · Sanofi",
+  q3h:"“A change strategy still in use today”",q3p:"Thecha structured the change strategy and drove adoption in a demanding environment, with assertiveness and excellent people skills.",q3a:"Change Management · Valeo",
+  fH:"What people often ask me",
+  f1:"When are you available?",f1p:"I am available from January 2027. For a long mission, it's best to talk as soon as your project is identified.",
+  f2:"Do you work remotely?",f2p:"Yes: on site, remote or hybrid, depending on your organisation. I also work on international projects, in English, across several sites or countries.",
+  f3:"What is your daily rate?",f3p:"It depends on the scope and terms of the mission. A 30-minute call is enough to make you a tailored proposal.",
+  f4:"Do you work on AI and Microsoft Copilot?",f4p:"Yes. I just led Microsoft 365 Copilot adoption across 6 sites: adoption strategy, use cases, training, Copilot agents and usage tracking.",
+  cH:"Your next rollout deserves to be adopted.",cP:"Freelance missions · change management · AI adoption · Paris, remote, international.",cNote:"30 minutes are enough to scope your needs",
+  cCal:"Book 30 minutes<small>Calendly</small>",cCv:"See my CV<small>PDF · 2 pages</small>",
+  legal:"Legal notice",privacy:"Privacy",
+  ckT:"A small cookie?",ckP:"Only to measure site traffic, anonymously. Nothing advertising-related.",ckNo:"Decline",ckYes:"Accept"
+};
+const JOBS = {
+  fr:[
+    {y:"2026",co:"Tekoah",tab:"Freelance",role:"Forward Deployed Transformation & Adoption Lead · Microsoft 365 Copilot",ctx:"Freelance · oct. à déc. 2026",pts:[["Groupe de distribution automobile","Adoption de Microsoft 365 Copilot sur 6 sites.","copilot"]]},
+    {y:"2024–2026",co:"KPMG",tab:"KPMG",role:"Chef de projet IT / PMO · Transformation digitale",ctx:"Finance · Pharma · Cosmétique",pts:[["BNP Paribas CIB","Déploiement international d'un outil achat.","bnp-paribas"],["Sanofi","Programme de séparation digitale.","sanofi"],["L'Oréal","Toolkit projet et supports pour un déploiement SAP S/4HANA."]]},
+    {y:"2022–2024",co:"Capgemini",tab:"Capgemini",role:"Consultante Change Management",ctx:"Secteur public · Industrie · Défense",pts:[["L'UGAP","SAP Fiori pour 300+ utilisateurs.","ugap"],["Valeo","Migration du PLM ENOVIA vers la 3DXP.","valeo"],["Ministère des Armées","Supports de vulgarisation et d'accompagnement au changement."],["FIVA","Entretiens métiers et diagnostic des processus documentaires."]]},
+    {y:"2020–2022",co:"Deloitte",tab:"Deloitte",role:"Consultante Transformation Digitale · alternance puis CDI",ctx:"Plateformes digitales internes",pts:[["Utilisateurs","Accompagnement et formation sur AEM et SharePoint."],["Refonte","Front end du SharePoint interne, avec les ingénieurs back end."],["Contenus","Communication interne et gouvernance documentaire."]]}
+  ],
+  en:[
+    {y:"2026",co:"Tekoah",tab:"Freelance",role:"Forward Deployed Transformation & Adoption Lead · Microsoft 365 Copilot",ctx:"Freelance · Oct. to Dec. 2026",pts:[["Car dealership group","Microsoft 365 Copilot adoption across 6 sites.","copilot"]]},
+    {y:"2024–2026",co:"KPMG",tab:"KPMG",role:"IT Project Manager / PMO · Digital transformation",ctx:"Finance · Pharma · Cosmetics",pts:[["BNP Paribas CIB","International rollout of a procurement tool.","bnp-paribas"],["Sanofi","Digital separation programme.","sanofi"],["L'Oréal","Project toolkit and materials for an SAP S/4HANA rollout."]]},
+    {y:"2022–2024",co:"Capgemini",tab:"Capgemini",role:"Change Management Consultant",ctx:"Public sector · Industry · Defence",pts:[["UGAP","SAP Fiori for 300+ users.","ugap"],["Valeo","PLM migration from ENOVIA to 3DXP.","valeo"],["French Ministry of the Armed Forces","Change support and explainer materials."],["FIVA","Business interviews and document process diagnosis."]]},
+    {y:"2020–2022",co:"Deloitte",tab:"Deloitte",role:"Digital Transformation Consultant · work-study, then permanent",ctx:"Internal digital platforms",pts:[["Users","Support and training on AEM and SharePoint."],["Redesign","Front end of the internal SharePoint, with the back-end engineers."],["Content","Internal communication and document governance."]]}
+  ]
+};
+const nodes=[...document.querySelectorAll('[data-i18n]')];
+const FR={}; nodes.forEach(n=>FR[n.dataset.i18n]=n.innerHTML);
+let lang='fr', job=0;
+function setLang(l){
+  lang=l; document.documentElement.lang=l;
+  nodes.forEach(n=>{const k=n.dataset.i18n; const v=(l==='en'?EN[k]:FR[k]); if(v!==undefined) n.innerHTML=v;});
+  document.querySelectorAll('.tog button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));
+  document.getElementById('cvLink').href = l==='en'?'cv/CV_Thecha_KOFFI_EN.pdf':'cv/CV_Thecha_KOFFI_FR.pdf';
+  document.querySelectorAll('.hl').forEach(h=>h.classList.add('on'));
+  renderTL(); try{localStorage.setItem('tk_lang',l)}catch(e){}
+}
+document.querySelectorAll('.tog button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+
+/* ---------- timeline ---------- */
+const rail=document.getElementById('tlRail'), panel=document.getElementById('tlPanel');
+function esc(s){return s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function renderTL(){
+  if(!rail) return;
+  const J=JOBS[lang];
+  rail.innerHTML=J.map((j,i)=>`<button role="tab" aria-selected="${i===job}" data-i="${i}"><small>${esc(j.y)}</small><strong>${esc(j.co)}</strong></button>`).join('');
+  const j=J[job];
+  panel.innerHTML=`<div class="fade-in"><span class="label">${esc(j.ctx)}</span><h3 style="margin-top:8px">${esc(j.co)}</h3><p class="role">${esc(j.role)}</p></div><ul class="fade-in">${j.pts.map(p=>`<li><b>${esc(p[0])}</b>${esc(p[1])}${p[2]?` <a class="tl-link" href="projets/${p[2]}.html">${lang==='en'?'See the project':'Voir le projet'} →</a>`:''}</li>`).join('')}</ul>`;
+  rail.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{job=+b.dataset.i;renderTL()}));
+}
+if(rail) rail.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){job=(job+(e.key==='ArrowRight'?1:-1)+4)%4;renderTL();rail.querySelector(`[data-i="${job}"]`).focus()}});
+
+/* ---------- theme ---------- */
+const root=document.documentElement;
+document.getElementById('themeBtn').addEventListener('click',()=>{
+  const dark=root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;
+  root.dataset.theme=dark?'light':'dark'; try{localStorage.setItem('tk_theme',root.dataset.theme)}catch(e){}
+});
+try{const t=localStorage.getItem('tk_theme'); if(t) root.dataset.theme=t;}catch(e){}
+
+/* ---------- nav, reveal, counters ---------- */
+const nav=document.getElementById('nav');
+addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>30),{passive:true});
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting) return;
+  const el=e.target; el.classList.add('on');
+  el.querySelectorAll('.hl').forEach(h=>setTimeout(()=>h.classList.add('on'),400));
+  el.querySelectorAll('[data-count]').forEach(c=>{
+    const end=+c.dataset.count, plus=c.hasAttribute('data-plus')?'+':'';
+    if(reduce){c.textContent=end+plus;return}
+    const t0=performance.now(), d=1400;
+    (function f(t){const k=Math.min(1,(t-t0)/d), v=Math.round(end*(1-Math.pow(1-k,3))); c.textContent=v+(k===1?plus:''); if(k<1) requestAnimationFrame(f)})(t0);
+  });
+  io.unobserve(el);
+}),{threshold:.18});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+/* ---------- dialogs + cookies ---------- */
+document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>document.getElementById(b.dataset.open).showModal()));
+const ck=document.getElementById('cookie');
+function ckSet(v){try{localStorage.setItem('tk_cookies',v)}catch(e){} ck.classList.remove('show'); if(v==='accepted') loadGA();}
+document.getElementById('ckYes').onclick=()=>ckSet('accepted');
+document.getElementById('ckNo').onclick=()=>ckSet('refused');
+document.getElementById('cookieLink').onclick=()=>ck.classList.add('show');
+try{ if(!localStorage.getItem('tk_cookies')) setTimeout(()=>ck.classList.add('show'),3500);}catch(e){}
+
+/* ---------- adoption field ---------- */
+(function(){
+  const cv=document.getElementById('field'), ctx=cv.getContext('2d'), hero=document.getElementById('hero'), pctEl=document.getElementById('pct'), barEl=document.getElementById('bar');
+  let W,H,dpr,dots=[],cols,rows,gap=26,mouse={x:-999,y:-999,active:false},adopted=0,frame=0,quiet=null;
+  const css=n=>getComputedStyle(root).getPropertyValue(n).trim();
+  function build(){
+    dpr=Math.min(2,devicePixelRatio||1); W=hero.clientWidth; H=hero.clientHeight;
+    cv.width=W*dpr; cv.height=H*dpr; ctx.setTransform(dpr,0,0,dpr,0,0);
+    gap=W<700?22:26; cols=Math.ceil(W/gap)+1; rows=Math.ceil(H/gap)+1; dots=[];
+    for(let r=0;r<rows;r++)for(let c=0;c<cols;c++){
+      dots.push({x:c*gap+(r%2?gap/2:0)+(Math.random()-.5)*4,y:r*gap+(Math.random()-.5)*4,a:0,t:0,ph:Math.random()*6.28});
+    }
+    [[.5,.13],[.96,.5],[.5,.95]].forEach(([fx,fy])=>{const d=nearest(W*fx,H*fy); if(d){d.a=1;d.champ=true}});
+    adopted=0;
+    const tb=document.getElementById('heroText').getBoundingClientRect(), hb=hero.getBoundingClientRect();
+    quiet={x0:tb.left-hb.left-10,y0:tb.top-hb.top-10,x1:tb.right-hb.left+10,y1:tb.bottom-hb.top+10};
+  }
+  function nearest(x,y){let b=null,bd=1e9;for(const d of dots){const q=(d.x-x)**2+(d.y-y)**2;if(q<bd){bd=q;b=d}}return b}
+  function idx(c,r){return (r<0||c<0||r>=rows||c>=cols)?null:dots[r*cols+c]}
+  function step(){
+    frame++;
+    const R=90;
+    if(mouse.active) for(const d of dots){const dx=d.x-mouse.x,dy=d.y-mouse.y; if(dx*dx+dy*dy<R*R) d.a=Math.min(1,d.a+.25)}
+    if(frame%6===0){
+      for(let r=0;r<rows;r++)for(let c=0;c<cols;c++){
+        const d=dots[r*cols+c]; if(d.a<1) continue;
+        if(Math.random()<.035){const n=idx(c+((Math.random()*3)|0)-1,r+((Math.random()*3)|0)-1); if(n&&n.a===0) n.a=.05}
+      }
+    }
+    let count=0;
+    for(const d of dots){ if(d.a>0&&d.a<1) d.a=Math.min(1,d.a+.03); if(d.a>=1) count++; }
+    adopted=count/dots.length;
+  }
+  function draw(t){
+    ctx.clearRect(0,0,W,H);
+    const ink=css('--dot'), co=css('--cobalt'), mark=css('--mark');
+    for(const d of dots){
+      if(d.a<=0){ctx.fillStyle=ink;ctx.beginPath();ctx.arc(d.x,d.y,1.5,0,6.283);ctx.fill();continue}
+      const q=quiet&&d.x>quiet.x0&&d.x<quiet.x1&&d.y>quiet.y0&&d.y<quiet.y1;
+      const s=q?1.4+d.a*.4:1.5+d.a*2.6+(d.champ?Math.sin(t/400+d.ph)*1.2+1:0);
+      ctx.globalAlpha=q?.14+d.a*.16:.25+d.a*.75; ctx.fillStyle=d.champ?mark:co;
+      ctx.beginPath();ctx.arc(d.x,d.y,s,0,6.283);ctx.fill();
+      if(d.champ){ctx.globalAlpha=.9;ctx.strokeStyle=co;ctx.lineWidth=1.2;ctx.stroke()}
+      ctx.globalAlpha=1;
+    }
+    pctEl.textContent=Math.round(adopted*100)+' %'; barEl.style.width=Math.round(adopted*100)+'%';
+  }
+  function loop(t){step();draw(t);requestAnimationFrame(loop)}
+  hero.addEventListener('pointermove',e=>{const b=cv.getBoundingClientRect();mouse.x=e.clientX-b.left;mouse.y=e.clientY-b.top;mouse.active=true},{passive:true});
+  hero.addEventListener('pointerleave',()=>mouse.active=false);
+  hero.addEventListener('pointerdown',e=>{const b=cv.getBoundingClientRect();const d=nearest(e.clientX-b.left,e.clientY-b.top);if(d){d.a=1;d.champ=true}});
+  document.getElementById('reset').addEventListener('click',build);
+  addEventListener('resize',()=>{clearTimeout(window.__rz);window.__rz=setTimeout(build,200)});
+  build();
+  let touched=false; hero.addEventListener('pointermove',()=>touched=true,{once:true});
+  if(!reduce) setTimeout(()=>{ if(touched) return; const t0=performance.now();
+    (function sweep(t){ const k=(t-t0)/1800; if(k>1||touched){mouse.active=false;return}
+      mouse.active=true; mouse.x=W*(.45+.5*k); mouse.y=H*(.25+.45*Math.sin(k*Math.PI)); requestAnimationFrame(sweep)})(t0); },2500);
+  if(reduce){ for(const d of dots) if(Math.random()<.25) d.a=1; step(); draw(0); hero.addEventListener('pointermove',()=>{step();draw(0)}); }
+  else requestAnimationFrame(loop);
+})();
+
+/* ---------- photo flip ---------- */
+const flip=document.getElementById('flip');
+flip.addEventListener('click',()=>{ if(matchMedia('(hover:hover)').matches) return; flip.setAttribute('aria-pressed',flip.getAttribute('aria-pressed')!=='true'); });
+
+/* ---------- menus ---------- */
+document.addEventListener('keydown',e=>{if(e.key==='Escape')mm(false)});
+const mmenu=document.getElementById('mmenu');
+function mm(o){mmenu.classList.toggle('open',o);mmenu.setAttribute('aria-hidden',!o);document.getElementById('burger').setAttribute('aria-expanded',o);if(o)document.getElementById('mclose').focus();document.body.style.overflow=o?'hidden':''}
+document.getElementById('burger').onclick=()=>mm(true);
+document.getElementById('mclose').onclick=()=>mm(false);
+mmenu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>mm(false)));
+
+/* ---------- scroll aids ---------- */
+const prog=document.getElementById('progress'), toTop=document.getElementById('toTop');
+const dotLinks=[...document.querySelectorAll('.dots-nav a')];
+const secs=dotLinks.map(a=>document.querySelector(a.getAttribute('href')));
+function onScroll(){
+  const h=document.documentElement.scrollHeight-innerHeight; prog.style.transform='scaleX('+(h>0?scrollY/h:0)+')';
+  toTop.classList.toggle('show',scrollY>innerHeight*.8);
+  let cur=0; secs.forEach((sec,i)=>{if(sec&&sec.getBoundingClientRect().top<innerHeight*.45) cur=i});
+  dotLinks.forEach((a,i)=>a.classList.toggle('on',i===cur));
+}
+addEventListener('scroll',onScroll,{passive:true}); onScroll();
+toTop.onclick=()=>scrollTo({top:0,behavior:reduce?'auto':'smooth'});
+
+/* ---------- cursor ---------- */
+if(matchMedia('(pointer:fine)').matches && !reduce){
+  const dot=document.getElementById('curDot'), ring=document.getElementById('curRing');
+  let mx=-100,my=-100,rx=-100,ry=-100;
+  addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY;root.classList.add('cur');
+    const t=e.target.closest('a,button,summary,[data-cursor]');
+    ring.classList.toggle('read',!!(t&&t.dataset.cursor==='read'));
+    ring.classList.toggle('link',!!t&&!(t.dataset.cursor==='read'));
+  },{passive:true});
+  document.addEventListener('pointerleave',()=>root.classList.remove('cur'));
+  addEventListener('pointerdown',()=>ring.classList.add('down'));addEventListener('pointerup',()=>ring.classList.remove('down'));
+  (function f(){rx+=(mx-rx)*.18;ry+=(my-ry)*.18;dot.style.transform=`translate(${mx}px,${my}px)`;ring.style.transform=`translate(${rx}px,${ry}px)`+(ring.classList.contains('down')?' scale(.8)':'');requestAnimationFrame(f)})();
+}
+
+/* ---------- start ---------- */
+if(matchMedia('(pointer: coarse)').matches){
+  FR.fieldnote="Touchez les points : c'est comme ça que l'adoption se propage.";
+  EN.fieldnote="Tap the dots: this is how adoption spreads.";
+  document.querySelector('[data-i18n="fieldnote"]').innerHTML=FR.fieldnote;
+}
+renderTL();
+try{const l=localStorage.getItem('tk_lang')||((navigator.language||'fr').startsWith('fr')?'fr':'en'); if(l!=='fr') setLang(l);}catch(e){}
+</script>
+</body>
+</html>
