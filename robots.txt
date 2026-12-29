@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://thechakoffi.com/sitemap.xml
